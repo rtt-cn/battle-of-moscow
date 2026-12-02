@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>Hex Calibrator V8.0 (Flat-Top)</title>
+    <style>
+        :root { --sidebar-w: 280px; --accent: #3498db; --bg: #111; --panel: #222; --river: #4fc3f7; }
+        body { margin: 0; padding: 0; font-family: system-ui, sans-serif; background: var(--bg); color: #eee; display: flex; height: 100vh; overflow: hidden; }
+        #sidebar { width: var(--sidebar-w); background: var(--panel); border-right: 1px solid #333; display: flex; flex-direction: column; z-index: 10; overflow-y: auto; }
+        .section { padding: 15px; border-bottom: 1px solid #444; }
+        h2 { font-size: 13px; color: var(--accent); margin: 0 0 12px 0; border-left: 3px solid var(--accent); padding-left: 8px; }
+        .mode-switcher { display: flex; gap: 2px; background: #000; padding: 2px; border-radius: 4px; margin-bottom: 15px; }
+        .mode-btn { flex: 1; border: none; background: transparent; color: #777; padding: 8px; cursor: pointer; font-size: 11px; font-weight: bold; }
+        .mode-btn.active { background: var(--accent); color: white; }
+        .input-group { margin-bottom: 12px; }
+        label { display: block; font-size: 11px; color: #aaa; margin-bottom: 4px; }
+        input[type="number"], input[type="text"] { background: #000; border: 1px solid #444; color: #00ff00; padding: 8px; width: 100%; box-sizing: border-box; font-size: 13px; font-family: monospace; border-radius: 4px; }
+        input[type="range"] { width: 100%; accent-color: var(--accent); cursor: pointer; }
+        button { background: #333; color: white; border: none; padding: 10px; margin: 4px 0; border-radius: 4px; cursor: pointer; width: 100%; font-size: 12px; transition: 0.2s; }
+        button:hover { background: #444; }
+        button.primary { background: var(--accent); font-weight: bold; }
+        button.edge-btn { background: #27ae60; font-weight: bold; }
+        #viewport { flex: 1; position: relative; overflow: hidden; background: #000; }
+        canvas { display: block; cursor: crosshair; }
+        #sel-info { color:#00ff00; font-size:11px; margin-bottom:10px; background:#000; padding:8px; white-space:pre; border:1px solid #333; border-radius: 4px; line-height: 1.4;}
+    </style>
+</head>
+<body>
+
+<div id="sidebar">
+    <div class="section">
+        <h2>1. 文件操作</h2>
+        <button onclick="document.getElementById('jsonIn').click()">载入 JSON 工程</button>
+        <button onclick="document.getElementById('imgIn').click()">载入底图图片</button>
+        <input type="file" id="jsonIn" accept=".json" style="display:none">
+        <input type="file" id="imgIn" accept="image/*" style="display:none">
+    </div>
+
+    <div class="section">
+        <h2>2. 视图调节</h2>
+        <div class="input-group">
+            <label>底图透明度</label>
+            <input type="range" id="bgOpacity" min="0" max="100" value="50" oninput="draw()">
+        </div>
+        <div class="input-group">
+            <label>网格线透明度</label>
+            <input type="range" id="gridOpacity" min="10" max="100" value="40" oninput="draw()">
+        </div>
+        <div class="input-group">
+            <label>地形填充透明度</label>
+            <input type="range" id="fillOpacity" min="0" max="100" value="60" oninput="draw()">
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>3. 校准工具</h2>
+        <div class="mode-switcher">
+            <button id="btn-mode-global" class="mode-btn active" onclick="setMode('global')">全局模式</button>
+            <button id="btn-mode-single" class="mode-btn" onclick="setMode('single')">单格微调</button>
+        </div>
+
+        <div id="ui-global">
+            <div class="input-group">
+                <label>基础半径 (Base Radius)</label>
+                <input type="number" id="baseRadiusInput" value="40.0" step="0.1" oninput="baseRadius = parseFloat(this.value)||1; draw();">
+            </div>
+            <p style="font-size:10px; color:#777; line-height:1.4">
+                [全局模式操作]<br>
+                • 鼠标左键：移动整个网格<br>
+                • 鼠标滚轮：增减基础半径<br>
+                • Ctrl+滚轮：画布缩放
+            </p>
+        </div>
+
+        <div id="ui-single" style="display:none">
+            <div id="sel-info">未选中任何格子</div>
+            <div class="input-group">
+                <label>当前格缩放 (Scale)</label>
+                <input type="number" id="sScale" value="1.00" step="0.01" oninput="updateSingleScale(this.value)">
+            </div>
+            <button onclick="resetSingle()" style="background:#c0392b">重置该格偏移与大小</button>
+            <p style="font-size:10px; color:#777; line-height:1.4; margin-top:10px">
+                [单格模式操作]<br>
+                • 鼠标左键：拖拽选中的格子<br>
+                • 鼠标滚轮：调整选中格缩放<br>
+                • 右键拖拽：移动画布
+            </p>
+        </div>
+    </div>
+
+    <div class="section" style="margin-top:auto">
+        <button class="primary" onclick="exportTilesCSV()">导出格子 CSV</button>
+        <button class="edge-btn" onclick="exportEdgesCSV()">导出格边 CSV</button>
+        <button onclick="exportJSON()">保存完整工程 JSON</button>
+    </div>
+</div>
+
+<div id="viewport">
+    <canvas id="canvas"></canvas>
+</div>
+
+<script>
+    const canvas = document.getElementById('canvas'), ctx = canvas.getContext('2d'), vp = document.getElementById('viewport');
+    let mapData = new Map();
+    let edgeData = new Map();
+    let bgImg = null, camera = { x: 0, y: 0, zoom: 0.6 };
+    let baseRadius = 40.0, gOffX = 0, gOffY = 0, editMode = 'global', selectedKey = null;
+    let isLDown = false, isRDown = false, lastMouse = { x: 0, y: 0 };
+
+    const DIRS = [[1, 0], [0, 1], [-1, 1], [-1, 0], [0, -1], [1, -1]];
+
+    const terrainDefs = {
+        flat: { name: '平地', color: '#7cb342' },
+        forest: { name: '森林', color: '#2e7d32' },
+        wetland: { name: '湿地', color: '#4db6ac' },
+        position: { name: '阵地', color: '#8d6e63', symbol: '⬡' },
+        town: { name: '城镇', color: '#ff8a65', symbol: '⌂' },
+        city: { name: '都市', color: '#7986cb', symbol: '⬢' },
+        supply: { name: '补给源', color: '#ff9800', symbol: '⛽' },
+        lake: { name: '湖泊', color: '#4fc3f7' }
+    };
+
+    const edgeDefs = {
+        'river': { name: '河流', color: '#0277bd', width: 5 },
+        'road1': { name: '一级道路', color: '#ffeb3b', width: 4 },
+        'road2': { name: '二级道路', color: '#ff9800', width: 3.5 },
+        'lake': { name: '湖泊', color: '#00acc1', width: 5 },
+        'railway': { name: '铁路', color: '#e91e63', width: 4, dash: [8, 4] }
+    };
+
+    function resize() { canvas.width = vp.clientWidth; canvas.height = vp.clientHeight; draw(); }
+    window.addEventListener('resize', resize);
+    resize();
+
+    function setMode(m) {
+        editMode = m;
+        document.querySelectorAll('.mode-btn').forEach(b => b.classList.remove('active'));
+        document.getElementById('btn-mode-' + m).classList.add('active');
+        document.getElementById('ui-global').style.display = m === 'global' ? 'block' : 'none';
+        document.getElementById('ui-single').style.display = m === 'single' ? 'block' : 'none';
+        draw();
+    }
+
+    function getHexPos(h) {
+        return {
+            x: (baseRadius * 3/2 * h.q + (h.ox || 0)) + gOffX,
+            y: (baseRadius * Math.sqrt(3) * (h.r + h.q/2) + (h.oy || 0)) + gOffY
+        };
+    }
+
+    function updateSingleScale(val) {
+        if(selectedKey && mapData.has(selectedKey)) {
+            mapData.get(selectedKey).scale = parseFloat(val) || 1.0;
+            draw();
+        }
+    }
+
+    function resetSingle() {
+        if (selectedKey && mapData.has(selectedKey)) {
+            const h = mapData.get(selectedKey);
+            h.ox = 0; h.oy = 0; h.scale = 1.0;
+            document.getElementById('sScale').value = "1.00";
+            draw();
+        }
+    }
+
+    function hexToRgb(hex) {
+        const result = /^#?([a-f\d]{2})([a-f\d]{2})([a-f\d]{2})$/i.exec(hex);
+        return result ? {
+            r: parseInt(result[1], 16),
+            g: parseInt(result[2], 16),
+            b: parseInt(result[3], 16)
+        } : { r: 51, g: 51, b: 51 };
+    }
+
+    function draw() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        ctx.save();
+        ctx.translate(camera.x, camera.y);
+        ctx.scale(camera.zoom, camera.zoom);
+
+        if (bgImg) {
+            ctx.globalAlpha = document.getElementById('bgOpacity').value / 100;
+            ctx.drawImage(bgImg, 0, 0);
+            ctx.globalAlpha = 1.0;
+        }
+
+        const edgeOffsets = {
+            'river': 0,
+            'road1': 0,
+            'road2': 0,
+            'lake': 0,
+            'railway': 0
+        };
+
+        edgeData.forEach((types, edgeKey) => {
+            if (!types || !Array.isArray(types)) return;
+            const count = types.length;
+            const widthFactor = Math.max(0.4, 1 - (count - 1) * 0.2);
+            const [k1, k2] = edgeKey.split('|');
+            const h1 = mapData.get(k1), h2 = mapData.get(k2);
+            if (!h1 || !h2) return;
+            const p1 = getHexPos(h1), p2 = getHexPos(h2);
+            const midX = (p1.x + p2.x) / 2, midY = (p1.y + p2.y) / 2;
+            const angle = Math.atan2(p2.y - p1.y, p2.x - p1.x);
+            const avgR = (baseRadius * (h1.scale||1) + baseRadius * (h2.scale||1)) / 2;
+            const vLenBase = avgR / Math.sqrt(3);
+
+            const sortedTypes = [...types].sort((a, b) => (edgeDefs[b]?.width || 0) - (edgeDefs[a]?.width || 0));
+
+            sortedTypes.forEach((type, typeIdx) => {
+                const def = edgeDefs[type];
+                if (!def) return;
+
+                ctx.strokeStyle = def.color;
+                ctx.lineWidth = def.width * widthFactor;
+                ctx.lineCap = "round";
+                if (def.dash) {
+                    ctx.setLineDash(def.dash);
+                } else {
+                    ctx.setLineDash([]);
+                }
+                ctx.beginPath();
+                if (type === 'river' || type === 'lake') {
+                    const perpX = Math.cos(angle + Math.PI/2);
+                    const perpY = Math.sin(angle + Math.PI/2);
+                    ctx.moveTo(midX + vLenBase * perpX, midY + vLenBase * perpY);
+                    ctx.lineTo(midX + vLenBase * Math.cos(angle - Math.PI/2), midY + vLenBase * Math.sin(angle - Math.PI/2));
+                } else {
+                    ctx.moveTo(p1.x, p1.y);
+                    ctx.lineTo(p2.x, p2.y);
+                }
+                ctx.stroke();
+            });
+        });
+
+        const gridAlpha = document.getElementById('gridOpacity').value / 100;
+        const fillAlpha = document.getElementById('fillOpacity').value / 100;
+        mapData.forEach((hex, key) => {
+            const pos = getHexPos(hex);
+            const r = baseRadius * (hex.scale || 1.0);
+            ctx.beginPath();
+            for (let i = 0; i < 6; i++) {
+                const ang = Math.PI / 180 * (60 * i);
+                ctx.lineTo(pos.x + r * Math.cos(ang), pos.y + r * Math.sin(ang));
+            }
+            ctx.closePath();
+
+            const isSel = (selectedKey === key);
+            const terrain = terrainDefs[hex.layers?.[0]] || { color: '#333' };
+
+            if (isSel) {
+                ctx.fillStyle = "rgba(0, 255, 0, 0.3)";
+                ctx.fill();
+                ctx.strokeStyle = "#00ff00";
+                ctx.lineWidth = 4 / camera.zoom;
+                ctx.stroke();
+            } else {
+                const hexColor = terrain.color || '#333';
+                const rgb = hexToRgb(hexColor);
+                ctx.fillStyle = `rgba(${rgb.r}, ${rgb.g}, ${rgb.b}, ${fillAlpha})`;
+                ctx.fill();
+                ctx.strokeStyle = `rgba(255, 255, 255, ${gridAlpha})`;
+                ctx.lineWidth = 1 / camera.zoom;
+                ctx.stroke();
+            }
+
+            if (hex.layers && hex.layers.length > 0) {
+                const layers = hex.layers;
+                const overlayLayers = layers.filter(l => terrainDefs[l] && terrainDefs[l].symbol);
+                overlayLayers.forEach((lKey, idx) => {
+                    const def = terrainDefs[lKey];
+                    const offsetY = (idx - (overlayLayers.length - 1) / 2) * r * 0.25;
+                    const centerY = pos.y + r * 0.15 + offsetY;
+
+                    if (lKey === 'position') {
+                        ctx.fillStyle = '#e74c3c';
+                        ctx.beginPath();
+                        ctx.moveTo(pos.x, centerY - r * 0.45);
+                        ctx.lineTo(pos.x + r * 0.4, centerY + r * 0.26);
+                        ctx.lineTo(pos.x - r * 0.4, centerY + r * 0.26);
+                        ctx.closePath();
+                        ctx.fill();
+                    } else {
+                        ctx.fillStyle = "rgba(0,0,0,0.5)";
+                        ctx.beginPath();
+                        ctx.arc(pos.x, centerY, r * 0.35, 0, Math.PI * 2);
+                        ctx.fill();
+                        ctx.strokeStyle = "#fff";
+                        ctx.lineWidth = 2 / camera.zoom;
+                        ctx.stroke();
+                        ctx.fillStyle = "#fff";
+                        ctx.font = `bold ${r * 0.45}px serif`;
+                        ctx.textAlign = "center";
+                        ctx.textBaseline = "middle";
+                        ctx.fillText(def.symbol, pos.x, centerY);
+                        ctx.textBaseline = "alphabetic";
+                    }
+                });
+            }
+        });
+
+        ctx.restore();
+    }
+
+    function exportTilesCSV() {
+        let rows = [["HexID", "Q", "R", "WorldX", "WorldY", "OffsetX", "OffsetY", "Scale", "FinalRadius", "Layers", "Tag"].join(",")];
+        mapData.forEach(h => {
+            const pos = getHexPos(h);
+            const s = h.scale || 1.0;
+            rows.push([
+                h.customLabel || `${h.q}_${h.r}`,
+                h.q, h.r,
+                pos.x.toFixed(2), pos.y.toFixed(2),
+                (h.ox||0).toFixed(2), (h.oy||0).toFixed(2),
+                s.toFixed(3),
+                (baseRadius * s).toFixed(2),
+                `"${(h.layers||['flat']).join(';')}"`,
+                `"${h.tag||''}"`
+            ].join(","));
+        });
+        downloadBlob(rows.join("\n"), "calibrated_tiles_v7.csv");
+    }
+
+    function exportEdgesCSV() {
+        let edgeMap = new Map();
+        mapData.forEach(h => {
+            const pos = getHexPos(h);
+            const r = baseRadius * (h.scale || 1.0);
+            const selfLabel = h.customLabel || `${h.q},${h.r}`;
+            let verts = [];
+            for (let i = 0; i < 6; i++) {
+                const ang = Math.PI / 180 * (60 * i);
+                verts.push({ x: pos.x + r * Math.cos(ang), y: pos.y + r * Math.sin(ang) });
+            }
+            DIRS.forEach((dir, i) => {
+                const nq = h.q + dir[0], nr = h.r + dir[1];
+                const neighbor = mapData.get(`${nq},${nr}`);
+                const neighborLabel = neighbor ? (neighbor.customLabel || `${nq},${nr}`) : "NULL";
+                const pair = [selfLabel, neighborLabel].sort();
+                const edgeKey = pair.join("--");
+                if (!edgeMap.has(edgeKey)) {
+                    const v1 = verts[i], v2 = verts[(i + 1) % 6];
+                    edgeMap.set(edgeKey, { id: edgeKey, hex1: pair[0], hex2: pair[1], x1: v1.x, y1: v1.y, x2: v2.x, y2: v2.y, type: 'normal' });
+                }
+            });
+        });
+        edgeData.forEach((types, keys) => {
+            const [k1, k2] = keys.split('|');
+            const h1 = mapData.get(k1), h2 = mapData.get(k2);
+            if(h1 && h2) {
+                const edgeKey = [h1.customLabel || k1, h2.customLabel || k2].sort().join("--");
+                if(edgeMap.has(edgeKey)) {
+                    const edgeStr = Array.isArray(types) ? types.join(';') : types;
+                    edgeMap.get(edgeKey).type = edgeStr;
+                }
+            }
+        });
+        let rows = [["EdgeID", "Hex1", "Hex2", "Type", "X1", "Y1", "X2", "Y2"].join(",")];
+        edgeMap.forEach(e => {
+            rows.push([`"${e.id}"`, `"${e.hex1}"`, `"${e.hex2}"`, `"${e.type}"`, e.x1.toFixed(2), e.y1.toFixed(2), e.x2.toFixed(2), e.y2.toFixed(2)].join(","));
+        });
+        downloadBlob(rows.join("\n"), "calibrated_edges_v7.csv");
+    }
+
+    function exportJSON() {
+        const tilesArr = Array.from(mapData.values()).map(h => ({
+            ...h,
+            ox: h.ox || 0,
+            oy: h.oy || 0,
+            scale: h.scale || 1.0
+        }));
+        const output = {
+            version: "7.0",
+            hexType: "flat-top",
+            baseRadius, gOffX, gOffY,
+            tiles: tilesArr,
+            edges: Array.from(edgeData.entries())
+        };
+        downloadBlob(JSON.stringify(output, null, 2), "calibrated_project_v7.json", "application/json");
+    }
+
+    function downloadBlob(content, filename, type="text/csv;charset=utf-8") {
+        const blob = new Blob(["\ufeff" + content], {type});
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = filename; a.click();
+    }
+
+    document.getElementById('jsonIn').onchange = (e) => {
+        const file = e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = (ev) => {
+            try {
+                const raw = JSON.parse(ev.target.result);
+                baseRadius = raw.baseRadius || (raw.settings && raw.settings.baseRadius) || 40.0;
+                gOffX = raw.gOffX || 0;
+                gOffY = raw.gOffY || 0;
+                document.getElementById('baseRadiusInput').value = baseRadius.toFixed(1);
+
+                const tilesSource = raw.tiles || raw.map || [];
+                edgeData = new Map((raw.edges || []).map(([k, v]) => {
+                    if (Array.isArray(v)) return [k, v];
+                    if (typeof v === 'string') return [k, [v]];
+                    return [k, []];
+                }));
+                mapData.clear();
+
+                tilesSource.forEach(item => {
+                    let q, r, data;
+                    if (Array.isArray(item)) { [q, r] = item[0].split(',').map(Number); data = item[1]; }
+                    else { q = item.q; r = item.r; data = item; }
+                    const hexObj = { ...data, q, r, ox: data.ox||0, oy: data.oy||0, scale: data.scale||1.0 };
+                    mapData.set(`${q},${r}`, hexObj);
+                });
+                draw();
+            } catch (err) { alert("加载失败，请检查文件格式"); }
+        };
+        reader.readAsText(file);
+    };
+
+    document.getElementById('imgIn').onchange = (e) => {
+        const reader = new FileReader();
+        reader.onload = ev => { bgImg = new Image(); bgImg.onload = draw; bgImg.src = ev.target.result; };
+        reader.readAsDataURL(e.target.files[0]);
+    };
+
+    vp.onwheel = (e) => {
+        e.preventDefault();
+        const isUp = e.deltaY < 0;
+        if (e.ctrlKey) {
+            const delta = isUp ? 1.1 : 0.9;
+            const oldZoom = camera.zoom;
+            camera.zoom *= delta;
+            const rect = canvas.getBoundingClientRect();
+            camera.x = (e.clientX - rect.left) - ((e.clientX - rect.left) - camera.x) * (camera.zoom / oldZoom);
+            camera.y = (e.clientY - rect.top) - ((e.clientY - rect.top) - camera.y) * (camera.zoom / oldZoom);
+        } else {
+            if (editMode === 'global') {
+                baseRadius = Math.max(1, baseRadius + (isUp ? 0.5 : -0.5));
+                document.getElementById('baseRadiusInput').value = baseRadius.toFixed(1);
+            } else if (editMode === 'single' && selectedKey) {
+                const h = mapData.get(selectedKey);
+                h.scale = Math.max(0.1, (h.scale||1.0) + (isUp ? 0.02 : -0.02));
+                document.getElementById('sScale').value = h.scale.toFixed(2);
+            }
+        }
+        draw();
+    };
+
+    vp.onmousedown = (e) => {
+        const rect = canvas.getBoundingClientRect();
+        const mx = (e.clientX - rect.left - camera.x) / camera.zoom;
+        const my = (e.clientY - rect.top - camera.y) / camera.zoom;
+
+        if (e.button === 0) {
+            isLDown = true;
+            let found = null, minD = Infinity;
+            mapData.forEach((hex, key) => {
+                const pos = getHexPos(hex);
+                const d = Math.hypot(mx - pos.x, my - pos.y);
+                if (d < baseRadius * (hex.scale||1.0) * 1.1 && d < minD) { found = key; minD = d; }
+            });
+
+            if (editMode === 'single') {
+                selectedKey = found;
+                if (found) {
+                    const h = mapData.get(found);
+                    document.getElementById('sel-info').innerText = `ID: ${h.customLabel || '无'}\n坐标: Q=${h.q}, R=${h.r}\n缩放: ${(h.scale||1).toFixed(2)}\n地形: ${(h.layers||['flat']).join(';')}`;
+                    document.getElementById('sScale').value = (h.scale || 1.0).toFixed(2);
+                } else {
+                    document.getElementById('sel-info').innerText = "未选中任何格子";
+                }
+            }
+        }
+        if (e.button === 2) isRDown = true;
+        lastMouse = { x: e.clientX, y: e.clientY };
+    };
+
+    window.onmousemove = (e) => {
+        if (!isLDown && !isRDown) return;
+        const dx = (e.clientX - lastMouse.x) / camera.zoom;
+        const dy = (e.clientY - lastMouse.y) / camera.zoom;
+
+        if (isLDown) {
+            if (editMode === 'global') {
+                gOffX += dx; gOffY += dy;
+            } else if (editMode === 'single' && selectedKey) {
+                const h = mapData.get(selectedKey);
+                h.ox = (h.ox || 0) + dx; h.oy = (h.oy || 0) + dy;
+            }
+        } else if (isRDown) {
+            camera.x += e.clientX - lastMouse.x;
+            camera.y += e.clientY - lastMouse.y;
+        }
+        lastMouse = { x: e.clientX, y: e.clientY };
+        draw();
+    };
+
+    window.onmouseup = () => { isLDown = false; isRDown = false; };
+    vp.oncontextmenu = e => e.preventDefault();
+
+</script>
+</body>
+</html>

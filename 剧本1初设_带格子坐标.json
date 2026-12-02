@@ -1,0 +1,1033 @@
+{
+  "scenario_name": "剧本1初设",
+  "game_name": "莫斯科攻防战",
+  "encoding_key": "0x31",
+  "total_units": 57,
+  "german_units_count": 57,
+  "soviet_units_count": 0,
+  "units": [
+    {
+      "image": "GE-InfDiv-4P",
+      "name": "GE-InfDiv-4P",
+      "map": "Main Map",
+      "x": 399,
+      "y": 2369,
+      "hex_col": 4,
+      "hex_row": 20,
+      "hex_label": "H420"
+    },
+    {
+      "image": "GE-InfDiv-4A",
+      "name": "GE-InfDiv-4A",
+      "map": "Main Map",
+      "x": 298,
+      "y": 2076,
+      "hex_col": 3,
+      "hex_row": 17,
+      "hex_label": "H317"
+    },
+    {
+      "image": "GE-InfDiv-9A",
+      "name": "GE-InfDiv-9A",
+      "map": "Main Map",
+      "x": 196,
+      "y": 143,
+      "hex_col": 2,
+      "hex_row": 1,
+      "hex_label": "H21"
+    },
+    {
+      "image": "GE-InfDiv-4A",
+      "name": "GE-InfDiv-4A",
+      "map": "Main Map",
+      "x": 196,
+      "y": 1666,
+      "hex_col": 2,
+      "hex_row": 14,
+      "hex_label": "H214"
+    },
+    {
+      "image": "GE-InfDiv-3P",
+      "name": "GE-InfDiv-3P",
+      "map": "Main Map",
+      "x": 298,
+      "y": 1490,
+      "hex_col": 3,
+      "hex_row": 12,
+      "hex_label": "H312"
+    },
+    {
+      "image": "GE-PzDiv-3P",
+      "name": "GE-PzDiv-3P",
+      "map": "Main Map",
+      "x": 196,
+      "y": 846,
+      "hex_col": 2,
+      "hex_row": 7,
+      "hex_label": "H27"
+    },
+    {
+      "image": "GE-MotInfBde-3P",
+      "name": "GE-MotInfBde-3P",
+      "map": "Main Map",
+      "x": 196,
+      "y": 846,
+      "hex_col": 2,
+      "hex_row": 7,
+      "hex_label": "H27"
+    },
+    {
+      "image": "GE-InfDiv-9A",
+      "name": "GE-InfDiv-9A",
+      "map": "Main Map",
+      "x": 196,
+      "y": 260,
+      "hex_col": 2,
+      "hex_row": 2,
+      "hex_label": "H22"
+    },
+    {
+      "image": "GE-InfDiv-4A",
+      "name": "GE-InfDiv-4A",
+      "map": "Main Map",
+      "x": 298,
+      "y": 1841,
+      "hex_col": 3,
+      "hex_row": 15,
+      "hex_label": "H315"
+    },
+    {
+      "image": "GE-InfDiv-3P",
+      "name": "GE-InfDiv-3P",
+      "map": "Main Map",
+      "x": 298,
+      "y": 1255,
+      "hex_col": 3,
+      "hex_row": 10,
+      "hex_label": "H310"
+    },
+    {
+      "image": "GE-CavDiv-2P",
+      "name": "GE-CavDiv-2P",
+      "map": "Main Map",
+      "x": 196,
+      "y": 3307,
+      "hex_col": 2,
+      "hex_row": 28,
+      "hex_label": "H228"
+    },
+    {
+      "image": "GE-InfDiv-2A",
+      "name": "GE-InfDiv-2A",
+      "map": "Main Map",
+      "x": 399,
+      "y": 2721,
+      "hex_col": 4,
+      "hex_row": 23,
+      "hex_label": "H423"
+    },
+    {
+      "image": "GE-PzDiv-4P",
+      "name": "GE-PzDiv-4P",
+      "map": "Main Map",
+      "x": 298,
+      "y": 2193,
+      "hex_col": 3,
+      "hex_row": 18,
+      "hex_label": "H318"
+    },
+    {
+      "image": "GE-InfDiv-2A",
+      "name": "GE-InfDiv-2A",
+      "map": "Main Map",
+      "x": 399,
+      "y": 2604,
+      "hex_col": 4,
+      "hex_row": 22,
+      "hex_label": "H422"
+    },
+    {
+      "image": "GE-InfDiv-9A",
+      "name": "GE-InfDiv-9A",
+      "map": "Main Map",
+      "x": 94,
+      "y": 435,
+      "hex_col": 1,
+      "hex_row": 3,
+      "hex_label": "H13"
+    },
+    {
+      "image": "GE-InfDiv-2A",
+      "name": "GE-InfDiv-2A",
+      "map": "Main Map",
+      "x": 399,
+      "y": 2838,
+      "hex_col": 4,
+      "hex_row": 24,
+      "hex_label": "H424"
+    },
+    {
+      "image": "GE-InfDiv-3P",
+      "name": "GE-InfDiv-3P",
+      "map": "Main Map",
+      "x": 196,
+      "y": 1315,
+      "hex_col": 2,
+      "hex_row": 11,
+      "hex_label": "H211"
+    },
+    {
+      "image": "GE-MotInfDiv-2P",
+      "name": "GE-MotInfDiv-2P",
+      "map": "Main Map",
+      "x": 399,
+      "y": 4010,
+      "hex_col": 4,
+      "hex_row": 34,
+      "hex_label": "H434"
+    },
+    {
+      "image": "GE-PzDiv-4P",
+      "name": "GE-PzDiv-4P",
+      "map": "Main Map",
+      "x": 196,
+      "y": 2252,
+      "hex_col": 2,
+      "hex_row": 19,
+      "hex_label": "H219"
+    },
+    {
+      "image": "GE-MotInfDiv-4P",
+      "name": "GE-MotInfDiv-4P",
+      "map": "Main Map",
+      "x": 196,
+      "y": 2252,
+      "hex_col": 2,
+      "hex_row": 19,
+      "hex_label": "H219"
+    },
+    {
+      "image": "GE-PzDiv-2P",
+      "name": "GE-PzDiv-2P",
+      "map": "Main Map",
+      "x": 399,
+      "y": 4127,
+      "hex_col": 4,
+      "hex_row": 35,
+      "hex_label": "H435"
+    },
+    {
+      "image": "GE-PzDiv-3P",
+      "name": "GE-PzDiv-3P",
+      "map": "Main Map",
+      "x": 196,
+      "y": 963,
+      "hex_col": 2,
+      "hex_row": 8,
+      "hex_label": "H28"
+    },
+    {
+      "image": "GE-PzDiv-2P",
+      "name": "GE-PzDiv-2P",
+      "map": "Main Map",
+      "x": 298,
+      "y": 3834,
+      "hex_col": 3,
+      "hex_row": 32,
+      "hex_label": "H332"
+    },
+    {
+      "image": "GE-InfDiv-9A",
+      "name": "GE-InfDiv-9A",
+      "map": "Main Map",
+      "x": 94,
+      "y": 318,
+      "hex_col": 1,
+      "hex_row": 2,
+      "hex_label": "H12"
+    },
+    {
+      "image": "GE-InfDiv-4P",
+      "name": "GE-InfDiv-4P",
+      "map": "Main Map",
+      "x": 399,
+      "y": 2252,
+      "hex_col": 4,
+      "hex_row": 19,
+      "hex_label": "H419"
+    },
+    {
+      "image": "GE-InfDiv-2A",
+      "name": "GE-InfDiv-2A",
+      "map": "Main Map",
+      "x": 94,
+      "y": 2427,
+      "hex_col": 1,
+      "hex_row": 20,
+      "hex_label": "H120"
+    },
+    {
+      "image": "GE-InfDiv-4A",
+      "name": "GE-InfDiv-4A",
+      "map": "Main Map",
+      "x": 196,
+      "y": 1783,
+      "hex_col": 2,
+      "hex_row": 15,
+      "hex_label": "H215"
+    },
+    {
+      "image": "GE-PzDiv-4P",
+      "name": "GE-PzDiv-4P",
+      "map": "Main Map",
+      "x": 298,
+      "y": 2310,
+      "hex_col": 3,
+      "hex_row": 19,
+      "hex_label": "H319"
+    },
+    {
+      "image": "GE-InfDiv-2P",
+      "name": "GE-InfDiv-2P",
+      "map": "Main Map",
+      "x": 298,
+      "y": 3131,
+      "hex_col": 3,
+      "hex_row": 26,
+      "hex_label": "H326"
+    },
+    {
+      "image": "GE-InfDiv-2A",
+      "name": "GE-InfDiv-2A",
+      "map": "Main Map",
+      "x": 399,
+      "y": 2487,
+      "hex_col": 4,
+      "hex_row": 21,
+      "hex_label": "H421"
+    },
+    {
+      "image": "GE-InfDiv-3P",
+      "name": "GE-InfDiv-3P",
+      "map": "Main Map",
+      "x": 196,
+      "y": 729,
+      "hex_col": 2,
+      "hex_row": 6,
+      "hex_label": "H26"
+    },
+    {
+      "image": "GE-InfDiv-3P",
+      "name": "GE-InfDiv-3P",
+      "map": "Main Map",
+      "x": 298,
+      "y": 1373,
+      "hex_col": 3,
+      "hex_row": 11,
+      "hex_label": "H311"
+    },
+    {
+      "image": "GE-InfDiv-3P",
+      "name": "GE-InfDiv-3P",
+      "map": "Main Map",
+      "x": 298,
+      "y": 904,
+      "hex_col": 3,
+      "hex_row": 7,
+      "hex_label": "H37"
+    },
+    {
+      "image": "GE-MotInfDiv-2P",
+      "name": "GE-MotInfDiv-2P",
+      "map": "Main Map",
+      "x": 196,
+      "y": 3541,
+      "hex_col": 2,
+      "hex_row": 30,
+      "hex_label": "H230"
+    },
+    {
+      "image": "GE-InfDiv-2A",
+      "name": "GE-InfDiv-2A",
+      "map": "Main Map",
+      "x": 399,
+      "y": 2955,
+      "hex_col": 4,
+      "hex_row": 25,
+      "hex_label": "H425"
+    },
+    {
+      "image": "GE-InfDiv-3P",
+      "name": "GE-InfDiv-3P",
+      "map": "Main Map",
+      "x": 298,
+      "y": 1138,
+      "hex_col": 3,
+      "hex_row": 9,
+      "hex_label": "H39"
+    },
+    {
+      "image": "GE-InfDiv-3P",
+      "name": "GE-InfDiv-3P",
+      "map": "Main Map",
+      "x": 196,
+      "y": 1080,
+      "hex_col": 2,
+      "hex_row": 9,
+      "hex_label": "H29"
+    },
+    {
+      "image": "GE-InfDiv-4A",
+      "name": "GE-InfDiv-4A",
+      "map": "Main Map",
+      "x": 298,
+      "y": 1959,
+      "hex_col": 3,
+      "hex_row": 16,
+      "hex_label": "H316"
+    },
+    {
+      "image": "GE-InfDiv-9A",
+      "name": "GE-InfDiv-9A",
+      "map": "Main Map",
+      "x": 94,
+      "y": 84,
+      "hex_col": 1,
+      "hex_row": -1,
+      "hex_label": "H1-1"
+    },
+    {
+      "image": "GE-Supply-4A",
+      "name": "GE-Supply-4A",
+      "map": "Main Map",
+      "x": 0,
+      "y": 0,
+      "hex_col": 0,
+      "hex_row": 0,
+      "hex_label": "H00"
+    },
+    {
+      "image": "GE-Supply-9A",
+      "name": "GE-Supply-9A",
+      "map": "Main Map",
+      "x": 0,
+      "y": 0,
+      "hex_col": 0,
+      "hex_row": 0,
+      "hex_label": "H00"
+    },
+    {
+      "image": "GE-Supply-2A",
+      "name": "GE-Supply-2A",
+      "map": "Main Map",
+      "x": 0,
+      "y": 0,
+      "hex_col": 0,
+      "hex_row": 0,
+      "hex_label": "H00"
+    },
+    {
+      "image": "GE-Supply-4P",
+      "name": "GE-Supply-4P",
+      "map": "Main Map",
+      "x": 0,
+      "y": 0,
+      "hex_col": 0,
+      "hex_row": 0,
+      "hex_label": "H00"
+    },
+    {
+      "image": "GE-Supply-2P",
+      "name": "GE-Supply-2P",
+      "map": "Main Map",
+      "x": 0,
+      "y": 0,
+      "hex_col": 0,
+      "hex_row": 0,
+      "hex_label": "H00"
+    },
+    {
+      "image": "GE-Supply-3P",
+      "name": "GE-Supply-3P",
+      "map": "Main Map",
+      "x": 0,
+      "y": 0,
+      "hex_col": 0,
+      "hex_row": 0,
+      "hex_label": "H00"
+    },
+    {
+      "image": "GE-InfDiv-2A",
+      "name": "GE-InfDiv-2A",
+      "map": "Eliminated Units Display"
+    },
+    {
+      "image": "GE-MotInfDiv-3P",
+      "name": "GE-MotInfDiv-3P",
+      "map": "Eliminated Units Display"
+    },
+    {
+      "image": "GE-InfDiv-2P",
+      "name": "GE-InfDiv-2P",
+      "map": "Eliminated Units Display"
+    },
+    {
+      "image": "GE-PzDiv-4A",
+      "name": "GE-PzDiv-4A",
+      "map": "Eliminated Units Display"
+    },
+    {
+      "image": "GE-MotInfDiv-2P",
+      "name": "GE-MotInfDiv-2P",
+      "map": "Eliminated Units Display"
+    },
+    {
+      "image": "GE-PzDiv-4P",
+      "name": "GE-PzDiv-4P",
+      "map": "Eliminated Units Display"
+    },
+    {
+      "image": "GE-MotInfDiv-4P",
+      "name": "GE-MotInfDiv-4P",
+      "map": "Eliminated Units Display"
+    },
+    {
+      "image": "GE-InfDiv-9A",
+      "name": "GE-InfDiv-9A",
+      "map": "Eliminated Units Display"
+    },
+    {
+      "image": "GE-PzDiv-2P",
+      "name": "GE-PzDiv-2P",
+      "map": "Eliminated Units Display"
+    },
+    {
+      "image": "GE-InfRegt-3P",
+      "name": "GE-InfRegt-3P",
+      "map": "Eliminated Units Display"
+    },
+    {
+      "image": "GE-MotInfRegt-2P",
+      "name": "GE-MotInfRegt-2P",
+      "map": "Eliminated Units Display"
+    },
+    {
+      "image": "GE-InfDiv-4A",
+      "name": "GE-InfDiv-4A",
+      "map": "Eliminated Units Display"
+    }
+  ],
+  "german_units": [
+    {
+      "image": "GE-InfDiv-4P",
+      "name": "GE-InfDiv-4P",
+      "map": "Main Map",
+      "x": 399,
+      "y": 2369,
+      "hex_col": 4,
+      "hex_row": 20,
+      "hex_label": "H420"
+    },
+    {
+      "image": "GE-InfDiv-4A",
+      "name": "GE-InfDiv-4A",
+      "map": "Main Map",
+      "x": 298,
+      "y": 2076,
+      "hex_col": 3,
+      "hex_row": 17,
+      "hex_label": "H317"
+    },
+    {
+      "image": "GE-InfDiv-9A",
+      "name": "GE-InfDiv-9A",
+      "map": "Main Map",
+      "x": 196,
+      "y": 143,
+      "hex_col": 2,
+      "hex_row": 1,
+      "hex_label": "H21"
+    },
+    {
+      "image": "GE-InfDiv-4A",
+      "name": "GE-InfDiv-4A",
+      "map": "Main Map",
+      "x": 196,
+      "y": 1666,
+      "hex_col": 2,
+      "hex_row": 14,
+      "hex_label": "H214"
+    },
+    {
+      "image": "GE-InfDiv-3P",
+      "name": "GE-InfDiv-3P",
+      "map": "Main Map",
+      "x": 298,
+      "y": 1490,
+      "hex_col": 3,
+      "hex_row": 12,
+      "hex_label": "H312"
+    },
+    {
+      "image": "GE-PzDiv-3P",
+      "name": "GE-PzDiv-3P",
+      "map": "Main Map",
+      "x": 196,
+      "y": 846,
+      "hex_col": 2,
+      "hex_row": 7,
+      "hex_label": "H27"
+    },
+    {
+      "image": "GE-MotInfBde-3P",
+      "name": "GE-MotInfBde-3P",
+      "map": "Main Map",
+      "x": 196,
+      "y": 846,
+      "hex_col": 2,
+      "hex_row": 7,
+      "hex_label": "H27"
+    },
+    {
+      "image": "GE-InfDiv-9A",
+      "name": "GE-InfDiv-9A",
+      "map": "Main Map",
+      "x": 196,
+      "y": 260,
+      "hex_col": 2,
+      "hex_row": 2,
+      "hex_label": "H22"
+    },
+    {
+      "image": "GE-InfDiv-4A",
+      "name": "GE-InfDiv-4A",
+      "map": "Main Map",
+      "x": 298,
+      "y": 1841,
+      "hex_col": 3,
+      "hex_row": 15,
+      "hex_label": "H315"
+    },
+    {
+      "image": "GE-InfDiv-3P",
+      "name": "GE-InfDiv-3P",
+      "map": "Main Map",
+      "x": 298,
+      "y": 1255,
+      "hex_col": 3,
+      "hex_row": 10,
+      "hex_label": "H310"
+    },
+    {
+      "image": "GE-CavDiv-2P",
+      "name": "GE-CavDiv-2P",
+      "map": "Main Map",
+      "x": 196,
+      "y": 3307,
+      "hex_col": 2,
+      "hex_row": 28,
+      "hex_label": "H228"
+    },
+    {
+      "image": "GE-InfDiv-2A",
+      "name": "GE-InfDiv-2A",
+      "map": "Main Map",
+      "x": 399,
+      "y": 2721,
+      "hex_col": 4,
+      "hex_row": 23,
+      "hex_label": "H423"
+    },
+    {
+      "image": "GE-PzDiv-4P",
+      "name": "GE-PzDiv-4P",
+      "map": "Main Map",
+      "x": 298,
+      "y": 2193,
+      "hex_col": 3,
+      "hex_row": 18,
+      "hex_label": "H318"
+    },
+    {
+      "image": "GE-InfDiv-2A",
+      "name": "GE-InfDiv-2A",
+      "map": "Main Map",
+      "x": 399,
+      "y": 2604,
+      "hex_col": 4,
+      "hex_row": 22,
+      "hex_label": "H422"
+    },
+    {
+      "image": "GE-InfDiv-9A",
+      "name": "GE-InfDiv-9A",
+      "map": "Main Map",
+      "x": 94,
+      "y": 435,
+      "hex_col": 1,
+      "hex_row": 3,
+      "hex_label": "H13"
+    },
+    {
+      "image": "GE-InfDiv-2A",
+      "name": "GE-InfDiv-2A",
+      "map": "Main Map",
+      "x": 399,
+      "y": 2838,
+      "hex_col": 4,
+      "hex_row": 24,
+      "hex_label": "H424"
+    },
+    {
+      "image": "GE-InfDiv-3P",
+      "name": "GE-InfDiv-3P",
+      "map": "Main Map",
+      "x": 196,
+      "y": 1315,
+      "hex_col": 2,
+      "hex_row": 11,
+      "hex_label": "H211"
+    },
+    {
+      "image": "GE-MotInfDiv-2P",
+      "name": "GE-MotInfDiv-2P",
+      "map": "Main Map",
+      "x": 399,
+      "y": 4010,
+      "hex_col": 4,
+      "hex_row": 34,
+      "hex_label": "H434"
+    },
+    {
+      "image": "GE-PzDiv-4P",
+      "name": "GE-PzDiv-4P",
+      "map": "Main Map",
+      "x": 196,
+      "y": 2252,
+      "hex_col": 2,
+      "hex_row": 19,
+      "hex_label": "H219"
+    },
+    {
+      "image": "GE-MotInfDiv-4P",
+      "name": "GE-MotInfDiv-4P",
+      "map": "Main Map",
+      "x": 196,
+      "y": 2252,
+      "hex_col": 2,
+      "hex_row": 19,
+      "hex_label": "H219"
+    },
+    {
+      "image": "GE-PzDiv-2P",
+      "name": "GE-PzDiv-2P",
+      "map": "Main Map",
+      "x": 399,
+      "y": 4127,
+      "hex_col": 4,
+      "hex_row": 35,
+      "hex_label": "H435"
+    },
+    {
+      "image": "GE-PzDiv-3P",
+      "name": "GE-PzDiv-3P",
+      "map": "Main Map",
+      "x": 196,
+      "y": 963,
+      "hex_col": 2,
+      "hex_row": 8,
+      "hex_label": "H28"
+    },
+    {
+      "image": "GE-PzDiv-2P",
+      "name": "GE-PzDiv-2P",
+      "map": "Main Map",
+      "x": 298,
+      "y": 3834,
+      "hex_col": 3,
+      "hex_row": 32,
+      "hex_label": "H332"
+    },
+    {
+      "image": "GE-InfDiv-9A",
+      "name": "GE-InfDiv-9A",
+      "map": "Main Map",
+      "x": 94,
+      "y": 318,
+      "hex_col": 1,
+      "hex_row": 2,
+      "hex_label": "H12"
+    },
+    {
+      "image": "GE-InfDiv-4P",
+      "name": "GE-InfDiv-4P",
+      "map": "Main Map",
+      "x": 399,
+      "y": 2252,
+      "hex_col": 4,
+      "hex_row": 19,
+      "hex_label": "H419"
+    },
+    {
+      "image": "GE-InfDiv-2A",
+      "name": "GE-InfDiv-2A",
+      "map": "Main Map",
+      "x": 94,
+      "y": 2427,
+      "hex_col": 1,
+      "hex_row": 20,
+      "hex_label": "H120"
+    },
+    {
+      "image": "GE-InfDiv-4A",
+      "name": "GE-InfDiv-4A",
+      "map": "Main Map",
+      "x": 196,
+      "y": 1783,
+      "hex_col": 2,
+      "hex_row": 15,
+      "hex_label": "H215"
+    },
+    {
+      "image": "GE-PzDiv-4P",
+      "name": "GE-PzDiv-4P",
+      "map": "Main Map",
+      "x": 298,
+      "y": 2310,
+      "hex_col": 3,
+      "hex_row": 19,
+      "hex_label": "H319"
+    },
+    {
+      "image": "GE-InfDiv-2P",
+      "name": "GE-InfDiv-2P",
+      "map": "Main Map",
+      "x": 298,
+      "y": 3131,
+      "hex_col": 3,
+      "hex_row": 26,
+      "hex_label": "H326"
+    },
+    {
+      "image": "GE-InfDiv-2A",
+      "name": "GE-InfDiv-2A",
+      "map": "Main Map",
+      "x": 399,
+      "y": 2487,
+      "hex_col": 4,
+      "hex_row": 21,
+      "hex_label": "H421"
+    },
+    {
+      "image": "GE-InfDiv-3P",
+      "name": "GE-InfDiv-3P",
+      "map": "Main Map",
+      "x": 196,
+      "y": 729,
+      "hex_col": 2,
+      "hex_row": 6,
+      "hex_label": "H26"
+    },
+    {
+      "image": "GE-InfDiv-3P",
+      "name": "GE-InfDiv-3P",
+      "map": "Main Map",
+      "x": 298,
+      "y": 1373,
+      "hex_col": 3,
+      "hex_row": 11,
+      "hex_label": "H311"
+    },
+    {
+      "image": "GE-InfDiv-3P",
+      "name": "GE-InfDiv-3P",
+      "map": "Main Map",
+      "x": 298,
+      "y": 904,
+      "hex_col": 3,
+      "hex_row": 7,
+      "hex_label": "H37"
+    },
+    {
+      "image": "GE-MotInfDiv-2P",
+      "name": "GE-MotInfDiv-2P",
+      "map": "Main Map",
+      "x": 196,
+      "y": 3541,
+      "hex_col": 2,
+      "hex_row": 30,
+      "hex_label": "H230"
+    },
+    {
+      "image": "GE-InfDiv-2A",
+      "name": "GE-InfDiv-2A",
+      "map": "Main Map",
+      "x": 399,
+      "y": 2955,
+      "hex_col": 4,
+      "hex_row": 25,
+      "hex_label": "H425"
+    },
+    {
+      "image": "GE-InfDiv-3P",
+      "name": "GE-InfDiv-3P",
+      "map": "Main Map",
+      "x": 298,
+      "y": 1138,
+      "hex_col": 3,
+      "hex_row": 9,
+      "hex_label": "H39"
+    },
+    {
+      "image": "GE-InfDiv-3P",
+      "name": "GE-InfDiv-3P",
+      "map": "Main Map",
+      "x": 196,
+      "y": 1080,
+      "hex_col": 2,
+      "hex_row": 9,
+      "hex_label": "H29"
+    },
+    {
+      "image": "GE-InfDiv-4A",
+      "name": "GE-InfDiv-4A",
+      "map": "Main Map",
+      "x": 298,
+      "y": 1959,
+      "hex_col": 3,
+      "hex_row": 16,
+      "hex_label": "H316"
+    },
+    {
+      "image": "GE-InfDiv-9A",
+      "name": "GE-InfDiv-9A",
+      "map": "Main Map",
+      "x": 94,
+      "y": 84,
+      "hex_col": 1,
+      "hex_row": -1,
+      "hex_label": "H1-1"
+    },
+    {
+      "image": "GE-Supply-4A",
+      "name": "GE-Supply-4A",
+      "map": "Main Map",
+      "x": 0,
+      "y": 0,
+      "hex_col": 0,
+      "hex_row": 0,
+      "hex_label": "H00"
+    },
+    {
+      "image": "GE-Supply-9A",
+      "name": "GE-Supply-9A",
+      "map": "Main Map",
+      "x": 0,
+      "y": 0,
+      "hex_col": 0,
+      "hex_row": 0,
+      "hex_label": "H00"
+    },
+    {
+      "image": "GE-Supply-2A",
+      "name": "GE-Supply-2A",
+      "map": "Main Map",
+      "x": 0,
+      "y": 0,
+      "hex_col": 0,
+      "hex_row": 0,
+      "hex_label": "H00"
+    },
+    {
+      "image": "GE-Supply-4P",
+      "name": "GE-Supply-4P",
+      "map": "Main Map",
+      "x": 0,
+      "y": 0,
+      "hex_col": 0,
+      "hex_row": 0,
+      "hex_label": "H00"
+    },
+    {
+      "image": "GE-Supply-2P",
+      "name": "GE-Supply-2P",
+      "map": "Main Map",
+      "x": 0,
+      "y": 0,
+      "hex_col": 0,
+      "hex_row": 0,
+      "hex_label": "H00"
+    },
+    {
+      "image": "GE-Supply-3P",
+      "name": "GE-Supply-3P",
+      "map": "Main Map",
+      "x": 0,
+      "y": 0,
+      "hex_col": 0,
+      "hex_row": 0,
+      "hex_label": "H00"
+    },
+    {
+      "image": "GE-InfDiv-2A",
+      "name": "GE-InfDiv-2A",
+      "map": "Eliminated Units Display"
+    },
+    {
+      "image": "GE-MotInfDiv-3P",
+      "name": "GE-MotInfDiv-3P",
+      "map": "Eliminated Units Display"
+    },
+    {
+      "image": "GE-InfDiv-2P",
+      "name": "GE-InfDiv-2P",
+      "map": "Eliminated Units Display"
+    },
+    {
+      "image": "GE-PzDiv-4A",
+      "name": "GE-PzDiv-4A",
+      "map": "Eliminated Units Display"
+    },
+    {
+      "image": "GE-MotInfDiv-2P",
+      "name": "GE-MotInfDiv-2P",
+      "map": "Eliminated Units Display"
+    },
+    {
+      "image": "GE-PzDiv-4P",
+      "name": "GE-PzDiv-4P",
+      "map": "Eliminated Units Display"
+    },
+    {
+      "image": "GE-MotInfDiv-4P",
+      "name": "GE-MotInfDiv-4P",
+      "map": "Eliminated Units Display"
+    },
+    {
+      "image": "GE-InfDiv-9A",
+      "name": "GE-InfDiv-9A",
+      "map": "Eliminated Units Display"
+    },
+    {
+      "image": "GE-PzDiv-2P",
+      "name": "GE-PzDiv-2P",
+      "map": "Eliminated Units Display"
+    },
+    {
+      "image": "GE-InfRegt-3P",
+      "name": "GE-InfRegt-3P",
+      "map": "Eliminated Units Display"
+    },
+    {
+      "image": "GE-MotInfRegt-2P",
+      "name": "GE-MotInfRegt-2P",
+      "map": "Eliminated Units Display"
+    },
+    {
+      "image": "GE-InfDiv-4A",
+      "name": "GE-InfDiv-4A",
+      "map": "Eliminated Units Display"
+    }
+  ],
+  "soviet_units": []
+}

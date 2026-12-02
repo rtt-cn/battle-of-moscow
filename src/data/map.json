@@ -1,0 +1,27 @@
+{
+    "hexRadius": 45,
+    "gOffX": 78.0,
+    "gOffY": 45.0,
+    "tiles": [
+        {"key": "0,0", "q": 0, "r": 0, "displayCoord": "2510", "data": {"layers": ["plains"], "tag": "", "customLabel": "莫斯科"}, "ox": 0, "oy": 0, "scale": 1},
+        {"key": "1,0", "q": 1, "r": 0, "displayCoord": "2509", "data": {"layers": ["plains"], "tag": "", "customLabel": ""}, "ox": 0, "oy": 0, "scale": 1},
+        {"key": "2,0", "q": 2, "r": 0, "displayCoord": "2508", "data": {"layers": ["plains"], "tag": "", "customLabel": ""}, "ox": 0, "oy": 0, "scale": 1},
+        {"key": "0,1", "q": 0, "r": 1, "displayCoord": "2410", "data": {"layers": ["plains"], "tag": "", "customLabel": ""}, "ox": 0, "oy": 0, "scale": 1},
+        {"key": "1,1", "q": 1, "r": 1, "displayCoord": "2409", "data": {"layers": ["forest"], "tag": "", "customLabel": ""}, "ox": 0, "oy": 0, "scale": 1},
+        {"key": "2,1", "q": 2, "r": 1, "displayCoord": "2408", "data": {"layers": ["plains"], "tag": "", "customLabel": ""}, "ox": 0, "oy": 0, "scale": 1},
+        {"key": "0,2", "q": 0, "r": 2, "displayCoord": "2310", "data": {"layers": ["plains"], "tag": "", "customLabel": ""}, "ox": 0, "oy": 0, "scale": 1},
+        {"key": "1,2", "q": 1, "r": 2, "displayCoord": "2309", "data": {"layers": ["town"], "tag": "", "customLabel": "图拉"}, "ox": 0, "oy": 0, "scale": 1},
+        {"key": "2,2", "q": 2, "r": 2, "displayCoord": "2308", "data": {"layers": ["plains"], "tag": "", "customLabel": ""}, "ox": 0, "oy": 0, "scale": 1},
+        {"key": "-1,0", "q": -1, "r": 0, "displayCoord": "2610", "data": {"layers": ["plains"], "tag": "", "customLabel": ""}, "ox": 0, "oy": 0, "scale": 1},
+        {"key": "-1,1", "q": -1, "r": 1, "displayCoord": "2511", "data": {"layers": ["plains"], "tag": "", "customLabel": ""}, "ox": 0, "oy": 0, "scale": 1},
+        {"key": "0,-1", "q": 0, "r": -1, "displayCoord": "2610", "data": {"layers": ["plains"], "tag": "", "customLabel": ""}, "ox": 0, "oy": 0, "scale": 1},
+        {"key": "1,-1", "q": 1, "r": -1, "displayCoord": "2611", "data": {"layers": ["forest"], "tag": "", "customLabel": ""}, "ox": 0, "oy": 0, "scale": 1},
+        {"key": "0,-2", "q": 0, "r": -2, "displayCoord": "2710", "data": {"layers": ["plains"], "tag": "", "customLabel": ""}, "ox": 0, "oy": 0, "scale": 1},
+        {"key": "1,-2", "q": 1, "r": -2, "displayCoord": "2711", "data": {"layers": ["plains"], "tag": "", "customLabel": ""}, "ox": 0, "oy": 0, "scale": 1},
+        {"key": "2,-2", "q": 2, "r": -2, "displayCoord": "2712", "data": {"layers": ["plains"], "tag": "", "customLabel": ""}, "ox": 0, "oy": 0, "scale": 1},
+        {"key": "-1,-1", "q": -1, "r": -1, "displayCoord": "2611", "data": {"layers": ["plains"], "tag": "", "customLabel": ""}, "ox": 0, "oy": 0, "scale": 1},
+        {"key": "-2,0", "q": -2, "r": 0, "displayCoord": "2710", "data": {"layers": ["plains"], "tag": "", "customLabel": ""}, "ox": 0, "oy": 0, "scale": 1},
+        {"key": "-2,1", "q": -2, "r": 1, "displayCoord": "2611", "data": {"layers": ["plains"], "tag": "", "customLabel": ""}, "ox": 0, "oy": 0, "scale": 1},
+        {"key": "-3,1", "q": -3, "r": 1, "displayCoord": "2712", "data": {"layers": ["plains"], "tag": "", "customLabel": ""}, "ox": 0, "oy": 0, "scale": 1}
+    ]
+}

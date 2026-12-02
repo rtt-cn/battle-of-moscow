@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>莫斯科攻防战 1941</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="top-bar">
+            <div id="turn-info">第 1 回合</div>
+            <div id="weather-info">天气: 晴朗</div>
+            <div id="prompt">游戏加载中...</div>
+            <div id="buttons">
+                <button id="btn-end-phase">结束阶段</button>
+                <button id="btn-undo">撤销</button>
+                <button id="btn-alert">提醒</button>
+                <button id="btn-hide-units">隐藏单位</button>
+            </div>
+        </div>
+
+        <div id="main-area">
+            <div id="map-container"></div>
+            <div id="side-panel">
+                <div id="unit-info">
+                    <h3>单位信息</h3>
+                    <div id="selected-unit-info"></div>
+                </div>
+                <div id="combat-log">
+                    <h3>战斗日志</h3>
+                </div>
+            </div>
+        </div>
+
+        <div id="message"></div>
+    </div>
+
+    <script src="src/main.js"></script>
+    <script>
+        let game = null
+        let currentView = null
+        let selectedUnitId = null
+        let alertMode = false
+
+        function initGame(role) {
+            const mapData = { tiles: window.mapTiles || [] }
+            game = window.RTTGame.init(role, mapData)
+            currentView = window.RTTGame.view()
+            renderGame()
+        }
+
+        function renderGame() {
+            document.getElementById('turn-info').textContent = '第 ' + game.turn + ' 回合'
+            document.getElementById('weather-info').textContent = '天气: ' + getWeatherName(game.weather)
+            document.getElementById('prompt').textContent = currentView.prompt || ''
+
+            renderMap()
+            renderUnits()
+            updateButtons()
+        }
+
+        function getWeatherName(weather) {
+            const names = {
+                "clear": "晴朗",
+                "rain": "雨天",
+                "snow": "雪天",
+                "frozen": "冻结"
+            }
+            return names[weather] || weather
+        }
+
+        function renderMap() {
+            const mapContainer = document.getElementById('map-container')
+            mapContainer.innerHTML = ''
+
+            if (!game.mapTiles) return
+
+            for (let tile of game.mapTiles) {
+                const hex = createHexElement(tile)
+                mapContainer.appendChild(hex)
+            }
+        }
+
+        function createHexElement(tile) {
+            const hex = document.createElement('div')
+            hex.className = 'hex'
+            hex.dataset.coord = tile.displayCoord
+
+            const terrain = getTerrainDisplay(tile)
+            hex.classList.add('terrain-' + terrain)
+
+            if (tile.data && tile.data.layers) {
+                for (let layer of tile.data.layers) {
+                    hex.classList.add('layer-' + layer)
+                }
+            }
+
+            hex.style.left = tile.x + 'px'
+            hex.style.top = tile.y + 'px'
+
+            hex.addEventListener('click', function() {
+                onHexClick(tile.displayCoord)
+            })
+
+            return hex
+        }
+
+        function getTerrainDisplay(tile) {
+            if (!tile.data || !tile.data.layers) return 'plains'
+            const layers = tile.data.layers
+            if (layers.includes('city')) return 'city'
+            if (layers.includes('town')) return 'town'
+            if (layers.includes('forest')) return 'forest'
+            if (layers.includes('swamp')) return 'swamp'
+            if (layers.includes('mountain')) return 'mountain'
+            if (layers.includes('position')) return 'position'
+            if (layers.includes('river')) return 'river'
+            if (layers.includes('lake')) return 'lake'
+            return 'plains'
+        }
+
+        function renderUnits() {
+            document.querySelectorAll('.hex').forEach(hex => {
+                hex.querySelectorAll('.unit').forEach(u => u.remove())
+            })
+
+            for (let unit of game.units) {
+                if (unit.eliminated) continue
+                const hex = document.querySelector('.hex[data-coord="' + unit.hex + '"]')
+                if (hex) {
+                    const unitEl = createUnitElement(unit)
+                    hex.appendChild(unitEl)
+                }
+            }
+        }
+
+        function createUnitElement(unit) {
+            const unitEl = document.createElement('div')
+            unitEl.className = 'unit unit-' + unit.side.toLowerCase()
+            unitEl.dataset.unitId = unit.id
+
+            if (unit.isUnknown) unitEl.classList.add('unit-unknown')
+            if (unit.isConfused) unitEl.classList.add('unit-confused')
+            if (unit.isIsolated) unitEl.classList.add('unit-isolated')
+            if (unit.isCutSupply) unitEl.classList.add('unit-cut-supply')
+
+            unitEl.innerHTML = '<div class="unit-name">' + unit.name + '</div>' +
+                '<div class="unit-combat">' + (unit.isUnknown ? '?' : unit.combat) + '</div>'
+
+            unitEl.addEventListener('click', function(e) {
+                e.stopPropagation()
+                onUnitClick(unit.id)
+            })
+
+            return unitEl
+        }
+
+        function onUnitClick(unitId) {
+            const unit = game.units.find(u => u.id === unitId)
+            if (!unit) return
+
+            if (alertMode) {
+                sendAlert(unit.hex)
+                return
+            }
+
+            if (game.active !== unit.side) return
+
+            selectedUnitId = unitId
+            document.querySelectorAll('.unit').forEach(u => u.classList.remove('selected'))
+            document.querySelector('.unit[data-unit-id="' + unitId + '"]')?.classList.add('selected')
+
+            if (game.phase === 'german_move' || game.phase === 'soviet_move') {
+                showValidMoves(unit)
+            }
+        }
+
+        function onHexClick(hexCoord) {
+            if (alertMode) {
+                sendAlert(hexCoord)
+                return
+            }
+
+            if (!selectedUnitId) return
+
+            const unit = game.units.find(u => u.id === selectedUnitId)
+            if (!unit) return
+
+            if (game.phase === 'german_move' || game.phase === 'soviet_move') {
+                if (currentView.validMoves && currentView.validMoves.includes(hexCoord)) {
+                    doMove(hexCoord)
+                }
+            } else if (game.phase === 'german_combat' || game.phase === 'soviet_combat') {
+                doAttack(hexCoord)
+            }
+        }
+
+        function showValidMoves(unit) {
+            clearHighlights()
+            const hexNeighbors = getHexNeighbors(unit.hex)
+            const validMoves = []
+
+            for (let hex of hexNeighbors) {
+                const hexEl = document.querySelector('.hex[data-coord="' + hex + '"]')
+                if (hexEl) {
+                    const terrain = getTerrainFromHex(hex)
+                    if (!terrain.isBorder) {
+                        hexEl.classList.add('valid-move')
+                        validMoves.push(hex)
+                    }
+                }
+            }
+
+            currentView.validMoves = validMoves
+        }
+
+        function getHexNeighbors(hex) {
+            const q = parseInt(hex.slice(0, 2))
+            const r = parseInt(hex.slice(2, 4))
+            const directions = [
+                [1, 0], [1, -1], [0, -1],
+                [-1, 0], [-1, 1], [0, 1]
+            ]
+            return directions.map(([dq, dr]) =>
+                String(q + dq).padStart(2, '0') + String(r + dr).padStart(2, '0')
+            )
+        }
+
+        function getTerrainFromHex(hex) {
+            const tile = game.mapTiles.find(t => t.displayCoord === hex)
+            if (!tile || !tile.data || !tile.data.layers) {
+                return { id: "plains", moveCost: 1, defenseBonus: 0, isBorder: false }
+            }
+            const layers = tile.data.layers
+            if (layers.includes('city')) return { id: "city", moveCost: 1, defenseBonus: 2, isBorder: false }
+            if (layers.includes('town')) return { id: "town", moveCost: 1, defenseBonus: 2, isBorder: false }
+            if (layers.includes('forest')) return { id: "forest", moveCost: 2, defenseBonus: 1, isBorder: false }
+            if (layers.includes('swamp')) return { id: "swamp", moveCost: 3, defenseBonus: 0, isBorder: false }
+            if (layers.includes('river')) return { id: "river", moveCost: 0, defenseBonus: 0, isBorder: true }
+            if (layers.includes('lake')) return { id: "lake", moveCost: 0, defenseBonus: 0, isBorder: true }
+            return { id: "plains", moveCost: 1, defenseBonus: 0, isBorder: false }
+        }
+
+        function clearHighlights() {
+            document.querySelectorAll('.valid-move').forEach(el => el.classList.remove('valid-move'))
+            document.querySelectorAll('.selected').forEach(el => el.classList.remove('selected'))
+        }
+
+        function doMove(targetHex) {
+            game = window.RTTGame.action(game, game.active, 'move', targetHex)
+            selectedUnitId = null
+            currentView = window.RTTGame.view()
+            renderGame()
+        }
+
+        function doAttack(targetHex) {
+            game = window.RTTGame.action(game, game.active, 'attack', targetHex)
+            selectedUnitId = null
+            currentView = window.RTTGame.view()
+            renderGame()
+        }
+
+        function onEndPhase() {
+            game = window.RTTGame.action(game, game.active, 'end_phase')
+            currentView = window.RTTGame.view()
+            selectedUnitId = null
+            clearHighlights()
+            renderGame()
+        }
+
+        function onUndo() {
+            game = window.RTTGame.action(game, game.active, 'undo')
+            currentView = window.RTTGame.view()
+            selectedUnitId = null
+            renderGame()
+        }
+
+        function toggleAlertMode() {
+            alertMode = !alertMode
+            document.getElementById('btn-alert').classList.toggle('active', alertMode)
+            document.body.classList.toggle('alert-mode', alertMode)
+        }
+
+        function sendAlert(hexCoord) {
+            console.log('Alert sent for hex:', hexCoord)
+            alertMode = false
+            document.getElementById('btn-alert').classList.remove('active')
+            document.body.classList.remove('alert-mode')
+        }
+
+        function updateButtons() {
+            document.getElementById('btn-end-phase').disabled = false
+            document.getElementById('btn-undo').disabled = !game.undo || game.undo.length === 0
+        }
+
+        document.getElementById('btn-end-phase').addEventListener('click', onEndPhase)
+        document.getElementById('btn-undo').addEventListener('click', onUndo)
+        document.getElementById('btn-alert').addEventListener('click', toggleAlertMode)
+        document.getElementById('btn-hide-units').addEventListener('click', function() {
+            document.body.classList.toggle('units-hidden')
+        })
+
+        if (typeof window.mapTiles !== 'undefined') {
+            initGame('German')
+        }
+    </script>
+</body>
+</html>

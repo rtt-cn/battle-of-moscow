@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#444">
+<meta charset="UTF-8">
+<title>莫斯科保卫战</title>
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/common/client.css">
+<link rel="stylesheet" href="play.css">
+<script defer src="/common/client.js"></script>
+<script defer src="play.js"></script>
+</head>
+<body>
+
+<header>
+    <div id="toolbar">
+        <details>
+            <summary><img src="/images/cog.svg"></summary>
+            <menu>
+                <li><a href="info/rules.html" target="_blank">规则</a>
+                <li class="separator">
+            </menu>
+        </details>
+        <button id="weather_button" onclick="toggle_weather_dialog()" title="回合天气">☁️</button>
+        <button id="units_button" onclick="toggle_units_dialog()" title="单位状态">📋</button>
+        <button id="losses_button" onclick="toggle_losses_dialog()" title="战损统计">💀</button>
+        <button id="supply_button" onclick="toggle_supply_dialog()" title="补给状态">📦</button>
+        <button id="faction_button" onclick="toggle_faction_dialog()" title="阵营专属">🎖️</button>
+        <button id="eliminated_button" onclick="toggle_eliminated_dialog()" title="被消灭单位">☠️</button>
+    </div>
+</header>
+
+<div id="weather_dialog" class="dialog" hidden>
+    <div class="dialog_header">回合与天气</div>
+    <div class="dialog_x" onclick="toggle_weather_dialog()">✖</div>
+    <div class="dialog_body">
+        <div id="weather_content"></div>
+    </div>
+</div>
+
+<div id="units_dialog" class="dialog" hidden>
+    <div class="dialog_header">单位状态</div>
+    <div class="dialog_x" onclick="toggle_units_dialog()">✖</div>
+    <div class="dialog_body">
+        <div id="units_content"></div>
+    </div>
+</div>
+
+<div id="losses_dialog" class="dialog" hidden>
+    <div class="dialog_header">战损统计</div>
+    <div class="dialog_x" onclick="toggle_losses_dialog()">✖</div>
+    <div class="dialog_body">
+        <div id="losses_content"></div>
+    </div>
+</div>
+
+<div id="supply_dialog" class="dialog" hidden>
+    <div class="dialog_header">补给状态</div>
+    <div class="dialog_x" onclick="toggle_supply_dialog()">✖</div>
+    <div class="dialog_body">
+        <div id="supply_content"></div>
+    </div>
+</div>
+
+<div id="faction_dialog" class="dialog" hidden>
+    <div class="dialog_header">阵营专属</div>
+    <div class="dialog_x" onclick="toggle_faction_dialog()">✖</div>
+    <div class="dialog_body">
+        <div id="faction_content"></div>
+    </div>
+</div>
+
+<div id="eliminated_dialog" class="dialog" hidden>
+    <div class="dialog_header">被消灭单位</div>
+    <div class="dialog_x" onclick="toggle_eliminated_dialog()">✖</div>
+    <div class="dialog_body">
+        <div id="eliminated_content"></div>
+    </div>
+</div>
+
+<aside>
+    <div id="roles">
+        <div class="role" id="role_German">
+            <div class="role_name">德军</div>
+            <div class="role_stat" id="german_score"></div>
+            <div class="role_user"></div>
+        </div>
+        <div class="role" id="role_Soviet">
+            <div class="role_name">苏军</div>
+            <div class="role_stat" id="soviet_score"></div>
+            <div class="role_user"></div>
+        </div>
+    </div>
+    <div id="turn_info"></div>
+    <div id="prompt"></div>
+    <div id="log"></div>
+</aside>
+
+<main>
+    <div id="mapwrap">
+        <div id="map"></div>
+    </div>
+</main>
+
+</body>
+</html>

@@ -1,0 +1,3877 @@
+[
+  {
+    "name": "22骑兵师",
+    "image": "SO-CavDiv-22-r.png",
+    "combat": 3,
+    "defense": 7,
+    "movement": 7,
+    "type": "cavalry",
+    "side": "Soviet",
+    "unitNum": 22,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 7,
+      "movement": 7
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "骑兵师",
+    "isUnknown": false,
+    "id": "SU1R"
+  },
+  {
+    "name": "24骑兵师",
+    "image": "SO-CavDiv-24-r.png",
+    "combat": 3,
+    "defense": 7,
+    "movement": 6,
+    "type": "cavalry",
+    "side": "Soviet",
+    "unitNum": 24,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 7,
+      "movement": 6
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "骑兵师",
+    "isUnknown": false,
+    "id": "SU1R"
+  },
+  {
+    "name": "29骑兵师",
+    "image": "SO-CavDiv-29-r.png",
+    "combat": 3,
+    "defense": 7,
+    "movement": 3,
+    "type": "cavalry",
+    "side": "Soviet",
+    "unitNum": 29,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 7,
+      "movement": 3
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "骑兵师",
+    "isUnknown": false,
+    "id": "SU1R"
+  },
+  {
+    "name": "41骑兵师",
+    "image": "SO-CavDiv-41-r.png",
+    "combat": 3,
+    "defense": 7,
+    "movement": 6,
+    "type": "cavalry",
+    "side": "Soviet",
+    "unitNum": 41,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 7,
+      "movement": 6
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "骑兵师",
+    "isUnknown": false,
+    "id": "SU1R"
+  },
+  {
+    "name": "46骑兵师",
+    "image": "SO-CavDiv-46-r.png",
+    "combat": 3,
+    "defense": 7,
+    "movement": 3,
+    "type": "cavalry",
+    "side": "Soviet",
+    "unitNum": 46,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 7,
+      "movement": 3
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "骑兵师",
+    "isUnknown": false,
+    "id": "SU1R"
+  },
+  {
+    "name": "50骑兵师",
+    "image": "SO-CavDiv-50-r.png",
+    "combat": 3,
+    "defense": 6,
+    "movement": 10,
+    "type": "cavalry",
+    "side": "Soviet",
+    "unitNum": 50,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 6,
+      "movement": 10
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "骑兵师",
+    "isUnknown": false,
+    "id": "SU1R"
+  },
+  {
+    "name": "52骑兵师",
+    "image": "SO-CavDiv-52-r.png",
+    "combat": 3,
+    "defense": 6,
+    "movement": 10,
+    "type": "cavalry",
+    "side": "Soviet",
+    "unitNum": 52,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 6,
+      "movement": 10
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "骑兵师",
+    "isUnknown": false,
+    "id": "SU1R"
+  },
+  {
+    "name": "75骑兵师",
+    "image": "SO-CavDiv-75-r.png",
+    "combat": 3,
+    "defense": 7,
+    "movement": 6,
+    "type": "cavalry",
+    "side": "Soviet",
+    "unitNum": 75,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 7,
+      "movement": 6
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "骑兵师",
+    "isUnknown": false,
+    "id": "SU1R"
+  },
+  {
+    "name": "1集团军指挥部",
+    "image": "SO-HQ-Army-1-Sh-f.png",
+    "combat": 5,
+    "defense": 10,
+    "movement": 0,
+    "type": "hq",
+    "side": "Soviet",
+    "unitNum": 1,
+    "scale": "XXXX",
+    "frontStats": {
+      "attack": 5,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "集团军指挥部",
+    "isUnknown": false,
+    "id": "SU1"
+  },
+  {
+    "name": "1集团军指挥部",
+    "image": "SO-HQ-Army-1-Sh-r.png",
+    "combat": 5,
+    "defense": 10,
+    "movement": 0,
+    "type": "hq",
+    "side": "Soviet",
+    "unitNum": 1,
+    "scale": "XXXX",
+    "frontStats": {
+      "attack": 5,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "集团军指挥部",
+    "isUnknown": false,
+    "id": "SU1R"
+  },
+  {
+    "name": "1集团军指挥部",
+    "image": "SO-HQ-Army-1-Sh-r.png",
+    "combat": 4,
+    "defense": 10,
+    "movement": 0,
+    "type": "hq",
+    "side": "Soviet",
+    "unitNum": 1,
+    "scale": "XXXX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "集团军指挥部（减员后）",
+    "isUnknown": false,
+    "id": "SU2R"
+  },
+  {
+    "name": "3集团军指挥部",
+    "image": "SO-HQ-Army-3-f.png",
+    "combat": 5,
+    "defense": 10,
+    "movement": 0,
+    "type": "hq",
+    "side": "Soviet",
+    "unitNum": 3,
+    "scale": "XXXX",
+    "frontStats": {
+      "attack": 5,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "集团军指挥部",
+    "isUnknown": false,
+    "id": "SU2"
+  },
+  {
+    "name": "3集团军指挥部",
+    "image": "SO-HQ-Army-3-r.png",
+    "combat": 5,
+    "defense": 10,
+    "movement": 0,
+    "type": "hq",
+    "side": "Soviet",
+    "unitNum": 3,
+    "scale": "XXXX",
+    "frontStats": {
+      "attack": 5,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "集团军指挥部",
+    "isUnknown": false,
+    "id": "SU2R"
+  },
+  {
+    "name": "3集团军指挥部",
+    "image": "SO-HQ-Army-3-r.png",
+    "combat": 4,
+    "defense": 10,
+    "movement": 0,
+    "type": "hq",
+    "side": "Soviet",
+    "unitNum": 3,
+    "scale": "XXXX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "集团军指挥部（减员后）",
+    "isUnknown": false,
+    "id": "SU3R"
+  },
+  {
+    "name": "4集团军指挥部",
+    "image": "SO-HQ-Army-4-Sh-f.png",
+    "combat": 5,
+    "defense": 10,
+    "movement": 0,
+    "type": "hq",
+    "side": "Soviet",
+    "unitNum": 4,
+    "scale": "XXXX",
+    "frontStats": {
+      "attack": 5,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "集团军指挥部",
+    "isUnknown": false,
+    "id": "SU3"
+  },
+  {
+    "name": "4集团军指挥部",
+    "image": "SO-HQ-Army-4-Sh-r.png",
+    "combat": 5,
+    "defense": 10,
+    "movement": 0,
+    "type": "hq",
+    "side": "Soviet",
+    "unitNum": 4,
+    "scale": "XXXX",
+    "frontStats": {
+      "attack": 5,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "集团军指挥部",
+    "isUnknown": false,
+    "id": "SU3R"
+  },
+  {
+    "name": "4集团军指挥部",
+    "image": "SO-HQ-Army-4-Sh-r.png",
+    "combat": 4,
+    "defense": 10,
+    "movement": 0,
+    "type": "hq",
+    "side": "Soviet",
+    "unitNum": 4,
+    "scale": "XXXX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "集团军指挥部（减员后）",
+    "isUnknown": false,
+    "id": "SU4R"
+  },
+  {
+    "name": "5集团军指挥部",
+    "image": "SO-HQ-Army-5-f.png",
+    "combat": 5,
+    "defense": 10,
+    "movement": 0,
+    "type": "hq",
+    "side": "Soviet",
+    "unitNum": 5,
+    "scale": "XXXX",
+    "frontStats": {
+      "attack": 5,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "集团军指挥部",
+    "isUnknown": false,
+    "id": "SU4"
+  },
+  {
+    "name": "5集团军指挥部",
+    "image": "SO-HQ-Army-5-r.png",
+    "combat": 5,
+    "defense": 10,
+    "movement": 0,
+    "type": "hq",
+    "side": "Soviet",
+    "unitNum": 5,
+    "scale": "XXXX",
+    "frontStats": {
+      "attack": 5,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "集团军指挥部",
+    "isUnknown": false,
+    "id": "SU4R"
+  },
+  {
+    "name": "5集团军指挥部",
+    "image": "SO-HQ-Army-5-r.png",
+    "combat": 4,
+    "defense": 10,
+    "movement": 0,
+    "type": "hq",
+    "side": "Soviet",
+    "unitNum": 5,
+    "scale": "XXXX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "集团军指挥部（减员后）",
+    "isUnknown": false,
+    "id": "SU5R"
+  },
+  {
+    "name": "10集团军指挥部",
+    "image": "SO-HQ-Army-10-f.png",
+    "combat": 5,
+    "defense": 10,
+    "movement": 0,
+    "type": "hq",
+    "side": "Soviet",
+    "unitNum": 10,
+    "scale": "XXXX",
+    "frontStats": {
+      "attack": 5,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "集团军指挥部",
+    "isUnknown": false,
+    "id": "SU5"
+  },
+  {
+    "name": "10集团军指挥部",
+    "image": "SO-HQ-Army-10-r.png",
+    "combat": 5,
+    "defense": 10,
+    "movement": 0,
+    "type": "hq",
+    "side": "Soviet",
+    "unitNum": 10,
+    "scale": "XXXX",
+    "frontStats": {
+      "attack": 5,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "集团军指挥部",
+    "isUnknown": false,
+    "id": "SU5R"
+  },
+  {
+    "name": "10集团军指挥部",
+    "image": "SO-HQ-Army-10-r.png",
+    "combat": 4,
+    "defense": 10,
+    "movement": 0,
+    "type": "hq",
+    "side": "Soviet",
+    "unitNum": 10,
+    "scale": "XXXX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "集团军指挥部（减员后）",
+    "isUnknown": false,
+    "id": "SU6R"
+  },
+  {
+    "name": "1-0集团军指挥部",
+    "image": "SO-HQ-Army-1-0-f.png",
+    "combat": 5,
+    "defense": 10,
+    "movement": 0,
+    "type": "hq",
+    "side": "Soviet",
+    "unitNum": "1-0",
+    "scale": "XXXX",
+    "frontStats": {
+      "attack": 5,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "集团军指挥部",
+    "isUnknown": false,
+    "id": "SU6"
+  },
+  {
+    "name": "1-0集团军指挥部",
+    "image": "SO-HQ-Army-1-0-r.png",
+    "combat": 5,
+    "defense": 10,
+    "movement": 0,
+    "type": "hq",
+    "side": "Soviet",
+    "unitNum": "1-0",
+    "scale": "XXXX",
+    "frontStats": {
+      "attack": 5,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "集团军指挥部",
+    "isUnknown": false,
+    "id": "SU6R"
+  },
+  {
+    "name": "1-0集团军指挥部",
+    "image": "SO-HQ-Army-1-0-r.png",
+    "combat": 4,
+    "defense": 10,
+    "movement": 0,
+    "type": "hq",
+    "side": "Soviet",
+    "unitNum": "1-0",
+    "scale": "XXXX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "集团军指挥部（减员后）",
+    "isUnknown": false,
+    "id": "SU7R"
+  },
+  {
+    "name": "46025集团军指挥部",
+    "image": "SO-HQ-Army-1-3-f.png",
+    "combat": 5,
+    "defense": 10,
+    "movement": 0,
+    "type": "hq",
+    "side": "Soviet",
+    "unitNum": 46025,
+    "scale": "XXXX",
+    "frontStats": {
+      "attack": 5,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "集团军指挥部",
+    "isUnknown": false,
+    "id": "SU7"
+  },
+  {
+    "name": "46025集团军指挥部",
+    "image": "SO-HQ-Army-1-3-r.png",
+    "combat": 5,
+    "defense": 10,
+    "movement": 0,
+    "type": "hq",
+    "side": "Soviet",
+    "unitNum": 46025,
+    "scale": "XXXX",
+    "frontStats": {
+      "attack": 5,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "集团军指挥部",
+    "isUnknown": false,
+    "id": "SU7R"
+  },
+  {
+    "name": "46025集团军指挥部",
+    "image": "SO-HQ-Army-1-3-r.png",
+    "combat": 4,
+    "defense": 10,
+    "movement": 0,
+    "type": "hq",
+    "side": "Soviet",
+    "unitNum": 46025,
+    "scale": "XXXX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "集团军指挥部（减员后）",
+    "isUnknown": false,
+    "id": "SU8R"
+  },
+  {
+    "name": "46028集团军指挥部",
+    "image": "SO-HQ-Army-1-6-f.png",
+    "combat": 5,
+    "defense": 10,
+    "movement": 0,
+    "type": "hq",
+    "side": "Soviet",
+    "unitNum": 46028,
+    "scale": "XXXX",
+    "frontStats": {
+      "attack": 5,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "集团军指挥部",
+    "isUnknown": false,
+    "id": "SU8"
+  },
+  {
+    "name": "46028集团军指挥部",
+    "image": "SO-HQ-Army-1-6-r.png",
+    "combat": 5,
+    "defense": 10,
+    "movement": 0,
+    "type": "hq",
+    "side": "Soviet",
+    "unitNum": 46028,
+    "scale": "XXXX",
+    "frontStats": {
+      "attack": 5,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "集团军指挥部",
+    "isUnknown": false,
+    "id": "SU8R"
+  },
+  {
+    "name": "46028集团军指挥部",
+    "image": "SO-HQ-Army-1-6-r.png",
+    "combat": 4,
+    "defense": 10,
+    "movement": 0,
+    "type": "hq",
+    "side": "Soviet",
+    "unitNum": 46028,
+    "scale": "XXXX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "集团军指挥部（减员后）",
+    "isUnknown": false,
+    "id": "SU9R"
+  },
+  {
+    "name": "46031集团军指挥部",
+    "image": "SO-HQ-Army-1-9-f.png",
+    "combat": 5,
+    "defense": 10,
+    "movement": 0,
+    "type": "hq",
+    "side": "Soviet",
+    "unitNum": 46031,
+    "scale": "XXXX",
+    "frontStats": {
+      "attack": 5,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "集团军指挥部",
+    "isUnknown": false,
+    "id": "SU9"
+  },
+  {
+    "name": "46031集团军指挥部",
+    "image": "SO-HQ-Army-1-9-r.png",
+    "combat": 5,
+    "defense": 10,
+    "movement": 0,
+    "type": "hq",
+    "side": "Soviet",
+    "unitNum": 46031,
+    "scale": "XXXX",
+    "frontStats": {
+      "attack": 5,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "集团军指挥部",
+    "isUnknown": false,
+    "id": "SU9R"
+  },
+  {
+    "name": "46031集团军指挥部",
+    "image": "SO-HQ-Army-1-9-r.png",
+    "combat": 4,
+    "defense": 10,
+    "movement": 0,
+    "type": "hq",
+    "side": "Soviet",
+    "unitNum": 46031,
+    "scale": "XXXX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "集团军指挥部（减员后）",
+    "isUnknown": false,
+    "id": "SU10R"
+  },
+  {
+    "name": "46055集团军指挥部",
+    "image": "SO-HQ-Army-2-2-f.png",
+    "combat": 5,
+    "defense": 10,
+    "movement": 0,
+    "type": "hq",
+    "side": "Soviet",
+    "unitNum": 46055,
+    "scale": "XXXX",
+    "frontStats": {
+      "attack": 5,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "集团军指挥部",
+    "isUnknown": false,
+    "id": "SU10"
+  },
+  {
+    "name": "46055集团军指挥部",
+    "image": "SO-HQ-Army-2-2-r.png",
+    "combat": 5,
+    "defense": 10,
+    "movement": 0,
+    "type": "hq",
+    "side": "Soviet",
+    "unitNum": 46055,
+    "scale": "XXXX",
+    "frontStats": {
+      "attack": 5,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "集团军指挥部",
+    "isUnknown": false,
+    "id": "SU10R"
+  },
+  {
+    "name": "46055集团军指挥部",
+    "image": "SO-HQ-Army-2-2-r.png",
+    "combat": 4,
+    "defense": 10,
+    "movement": 0,
+    "type": "hq",
+    "side": "Soviet",
+    "unitNum": 46055,
+    "scale": "XXXX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "集团军指挥部（减员后）",
+    "isUnknown": false,
+    "id": "SU11R"
+  },
+  {
+    "name": "46057集团军指挥部",
+    "image": "SO-HQ-Army-2-4-f.png",
+    "combat": 5,
+    "defense": 10,
+    "movement": 0,
+    "type": "hq",
+    "side": "Soviet",
+    "unitNum": 46057,
+    "scale": "XXXX",
+    "frontStats": {
+      "attack": 5,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "集团军指挥部",
+    "isUnknown": false,
+    "id": "SU11"
+  },
+  {
+    "name": "46057集团军指挥部",
+    "image": "SO-HQ-Army-2-4-r.png",
+    "combat": 5,
+    "defense": 10,
+    "movement": 0,
+    "type": "hq",
+    "side": "Soviet",
+    "unitNum": 46057,
+    "scale": "XXXX",
+    "frontStats": {
+      "attack": 5,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "集团军指挥部",
+    "isUnknown": false,
+    "id": "SU11R"
+  },
+  {
+    "name": "46057集团军指挥部",
+    "image": "SO-HQ-Army-2-4-r.png",
+    "combat": 4,
+    "defense": 10,
+    "movement": 0,
+    "type": "hq",
+    "side": "Soviet",
+    "unitNum": 46057,
+    "scale": "XXXX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "集团军指挥部（减员后）",
+    "isUnknown": false,
+    "id": "SU12R"
+  },
+  {
+    "name": "46082集团军指挥部",
+    "image": "SO-HQ-Army-3-1-f.png",
+    "combat": 5,
+    "defense": 10,
+    "movement": 0,
+    "type": "hq",
+    "side": "Soviet",
+    "unitNum": 46082,
+    "scale": "XXXX",
+    "frontStats": {
+      "attack": 5,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "集团军指挥部",
+    "isUnknown": false,
+    "id": "SU12"
+  },
+  {
+    "name": "46082集团军指挥部",
+    "image": "SO-HQ-Army-3-1-r.png",
+    "combat": 5,
+    "defense": 10,
+    "movement": 0,
+    "type": "hq",
+    "side": "Soviet",
+    "unitNum": 46082,
+    "scale": "XXXX",
+    "frontStats": {
+      "attack": 5,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "集团军指挥部",
+    "isUnknown": false,
+    "id": "SU12R"
+  },
+  {
+    "name": "46082集团军指挥部",
+    "image": "SO-HQ-Army-3-1-r.png",
+    "combat": 4,
+    "defense": 10,
+    "movement": 0,
+    "type": "hq",
+    "side": "Soviet",
+    "unitNum": 46082,
+    "scale": "XXXX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "集团军指挥部（减员后）",
+    "isUnknown": false,
+    "id": "SU13R"
+  },
+  {
+    "name": "46083集团军指挥部",
+    "image": "SO-HQ-Army-3-2-f.png",
+    "combat": 5,
+    "defense": 10,
+    "movement": 0,
+    "type": "hq",
+    "side": "Soviet",
+    "unitNum": 46083,
+    "scale": "XXXX",
+    "frontStats": {
+      "attack": 5,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "集团军指挥部",
+    "isUnknown": false,
+    "id": "SU13"
+  },
+  {
+    "name": "46083集团军指挥部",
+    "image": "SO-HQ-Army-3-2-r.png",
+    "combat": 5,
+    "defense": 10,
+    "movement": 0,
+    "type": "hq",
+    "side": "Soviet",
+    "unitNum": 46083,
+    "scale": "XXXX",
+    "frontStats": {
+      "attack": 5,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "集团军指挥部",
+    "isUnknown": false,
+    "id": "SU13R"
+  },
+  {
+    "name": "46083集团军指挥部",
+    "image": "SO-HQ-Army-3-2-r.png",
+    "combat": 4,
+    "defense": 10,
+    "movement": 0,
+    "type": "hq",
+    "side": "Soviet",
+    "unitNum": 46083,
+    "scale": "XXXX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "集团军指挥部（减员后）",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "步兵GroA",
+    "image": "SO-Inf-Bde-GroA-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": "GroA",
+    "scale": "X",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵旅",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "步兵GroB",
+    "image": "SO-Inf-Bde-GroB-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": "GroB",
+    "scale": "X",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵旅",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "步兵GroC",
+    "image": "SO-Inf-Bde-GroC-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": "GroC",
+    "scale": "X",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵旅",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "1GdM步兵师",
+    "image": "SO-Inf-Div-1GdM-r.png",
+    "combat": 3,
+    "defense": 7,
+    "movement": 7,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": "1GdM",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 7,
+      "movement": 7
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "近卫步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "1Gd步兵师",
+    "image": "SO-Inf-Div-1Gd-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": "1Gd",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "近卫步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "2GD步兵师",
+    "image": "SO-Inf-Div-2GD-r.png",
+    "combat": 3,
+    "defense": 7,
+    "movement": 7,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": "2GD",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 7,
+      "movement": 7
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "近卫步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "2步兵师",
+    "image": "SO-Inf-Div-2-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 2,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "5步兵师",
+    "image": "SO-Inf-Div-5-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 5,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "6Gd步兵师",
+    "image": "SO-Inf-Div-6Gd-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": "6Gd",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "近卫步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "6步兵师",
+    "image": "SO-Inf-Div-6-r.png",
+    "combat": 3,
+    "defense": 7,
+    "movement": 7,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 6,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 7,
+      "movement": 7
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "7Gd步兵师",
+    "image": "SO-Inf-Div-7Gd-r.png",
+    "combat": 3,
+    "defense": 7,
+    "movement": 7,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": "7Gd",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 7,
+      "movement": 7
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "近卫步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "8步兵师",
+    "image": "SO-Inf-Div-8-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 8,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "17步兵师",
+    "image": "SO-Inf-Div-17-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 17,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "19步兵师",
+    "image": "SO-Inf-Div-19-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 19,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "32步兵师",
+    "image": "SO-Inf-Div-32-r.png",
+    "combat": 3,
+    "defense": 7,
+    "movement": 3,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 32,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 7,
+      "movement": 3
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "38步兵师",
+    "image": "SO-Inf-Div-38-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 38,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "50步兵师",
+    "image": "SO-Inf-Div-50-r.png",
+    "combat": 3,
+    "defense": 7,
+    "movement": 3,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 50,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 7,
+      "movement": 3
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "53步兵师",
+    "image": "SO-Inf-Div-53-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 53,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "73步兵师",
+    "image": "SO-Inf-Div-73-r.png",
+    "combat": 3,
+    "defense": 7,
+    "movement": 7,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 73,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 7,
+      "movement": 7
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "78步兵师",
+    "image": "SO-Inf-Div-78-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 78,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "82步兵师",
+    "image": "SO-Inf-Div-82-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 82,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "89步兵师",
+    "image": "SO-Inf-Div-89-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 89,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "91步兵师",
+    "image": "SO-Inf-Div-91-r.png",
+    "combat": 3,
+    "defense": 7,
+    "movement": 3,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 91,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 7,
+      "movement": 3
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "103步兵师",
+    "image": "SO-Inf-Div-103-r.png",
+    "combat": 3,
+    "defense": 7,
+    "movement": 7,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 103,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 7,
+      "movement": 7
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "106步兵师",
+    "image": "SO-Inf-Div-106-r.png",
+    "combat": 3,
+    "defense": 7,
+    "movement": 3,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 106,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 7,
+      "movement": 3
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "107步兵师",
+    "image": "SO-Inf-Div-107-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 107,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "108步兵师",
+    "image": "SO-Inf-Div-108-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 108,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "110步兵师",
+    "image": "SO-Inf-Div-110-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 110,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "119步兵师",
+    "image": "SO-Inf-Div-119-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 119,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "121步兵师",
+    "image": "SO-Inf-Div-121-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 121,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "129步兵师",
+    "image": "SO-Inf-Div-129-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 129,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "132步兵师",
+    "image": "SO-Inf-Div-132-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 132,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "133步兵师",
+    "image": "SO-Inf-Div-133-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 133,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "137步兵师",
+    "image": "SO-Inf-Div-137-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 137,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "143步兵师",
+    "image": "SO-Inf-Div-143-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 143,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "148步兵师",
+    "image": "SO-Inf-Div-148-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 148,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "154步兵师",
+    "image": "SO-Inf-Div-154-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 154,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "158步兵师",
+    "image": "SO-Inf-Div-158-r.png",
+    "combat": 3,
+    "defense": 7,
+    "movement": 3,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 158,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 7,
+      "movement": 3
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "160步兵师",
+    "image": "SO-Inf-Div-160-r.png",
+    "combat": 3,
+    "defense": 7,
+    "movement": 3,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 160,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 7,
+      "movement": 3
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "162步兵师",
+    "image": "SO-Inf-Div-162-r.png",
+    "combat": 3,
+    "defense": 7,
+    "movement": 3,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 162,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 7,
+      "movement": 3
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "170步兵师",
+    "image": "SO-Inf-Div-170-r.png",
+    "combat": 3,
+    "defense": 7,
+    "movement": 3,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 170,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 7,
+      "movement": 3
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "178步兵师",
+    "image": "SO-Inf-Div-178-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 178,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "179步兵师",
+    "image": "SO-Inf-Div-179-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 179,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "185步兵师",
+    "image": "SO-Inf-Div-185-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 185,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "194步兵师",
+    "image": "SO-Inf-Div-194-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 194,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "201步兵师",
+    "image": "SO-Inf-Div-201-r.png",
+    "combat": 3,
+    "defense": 7,
+    "movement": 3,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 201,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 7,
+      "movement": 3
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "211步兵师",
+    "image": "SO-Inf-Div-211-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 211,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "217步兵师",
+    "image": "SO-Inf-Div-217-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 217,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "242步兵师",
+    "image": "SO-Inf-Div-242-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 242,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "246步兵师",
+    "image": "SO-Inf-Div-246-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 246,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "249步兵师",
+    "image": "SO-Inf-Div-249-r.png",
+    "combat": 3,
+    "defense": 7,
+    "movement": 3,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 249,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 7,
+      "movement": 3
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "258步兵师",
+    "image": "SO-Inf-Div-258-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 258,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "278步兵师",
+    "image": "SO-Inf-Div-278-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 278,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "280步兵师",
+    "image": "SO-Inf-Div-280-r.png",
+    "combat": 3,
+    "defense": 7,
+    "movement": 3,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 280,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 7,
+      "movement": 3
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "312步兵师",
+    "image": "SO-Inf-Div-312-r.png",
+    "combat": 3,
+    "defense": 7,
+    "movement": 3,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 312,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 7,
+      "movement": 3
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "322步兵师",
+    "image": "SO-Inf-Div-322-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 322,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "324步兵师",
+    "image": "SO-Inf-Div-324-r.png",
+    "combat": 3,
+    "defense": 7,
+    "movement": 3,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 324,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 7,
+      "movement": 3
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "326步兵师",
+    "image": "SO-Inf-Div-326-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 326,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "329步兵师",
+    "image": "SO-Inf-Div-329-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 329,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "336步兵师",
+    "image": "SO-Inf-Div-336-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 8,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 336,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 8
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "340步兵师",
+    "image": "SO-Inf-Div-340-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 340,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "346步兵师",
+    "image": "SO-Inf-Div-346-r.png",
+    "combat": 3,
+    "defense": 7,
+    "movement": 3,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 346,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 7,
+      "movement": 3
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "352步兵师",
+    "image": "SO-Inf-Div-352-r.png",
+    "combat": 3,
+    "defense": 7,
+    "movement": 3,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 352,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 7,
+      "movement": 3
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "354步兵师",
+    "image": "SO-Inf-Div-354-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 354,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "355步兵师",
+    "image": "SO-Inf-Div-355-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 355,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "359步兵师",
+    "image": "SO-Inf-Div-359-r.png",
+    "combat": 3,
+    "defense": 7,
+    "movement": 3,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 359,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 7,
+      "movement": 3
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "365步兵师",
+    "image": "SO-Inf-Div-365-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 365,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "369步兵师",
+    "image": "SO-Inf-Div-369-r.png",
+    "combat": 3,
+    "defense": 7,
+    "movement": 7,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 369,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 7,
+      "movement": 7
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "379步兵师",
+    "image": "SO-Inf-Div-379-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 379,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "K1火箭炮营",
+    "image": "SO-Kat-Bn-K1-f.png",
+    "combat": 0,
+    "defense": 6,
+    "movement": 0,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": "K1",
+    "scale": "II",
+    "frontStats": {
+      "attack": 0,
+      "defense": 6,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "近卫炮兵营",
+    "isUnknown": false,
+    "id": "SU14"
+  },
+  {
+    "name": "K1火箭炮营",
+    "image": "SO-Kat-Bn-K1-r.png",
+    "combat": 0,
+    "defense": 6,
+    "movement": 0,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": "K1",
+    "scale": "II",
+    "frontStats": {
+      "attack": 0,
+      "defense": 6,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "近卫炮兵营",
+    "isUnknown": false,
+    "id": "SU14R"
+  },
+  {
+    "name": "K2火箭炮营",
+    "image": "SO-Kat-Bn-K2-f.png",
+    "combat": 0,
+    "defense": 6,
+    "movement": 0,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": "K2",
+    "scale": "II",
+    "frontStats": {
+      "attack": 0,
+      "defense": 6,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "近卫炮兵营",
+    "isUnknown": false,
+    "id": "SU15"
+  },
+  {
+    "name": "K2火箭炮营",
+    "image": "SO-Kat-Bn-K2-r.png",
+    "combat": 0,
+    "defense": 6,
+    "movement": 0,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": "K2",
+    "scale": "II",
+    "frontStats": {
+      "attack": 0,
+      "defense": 6,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "近卫炮兵营",
+    "isUnknown": false,
+    "id": "SU15R"
+  },
+  {
+    "name": "K3火箭炮营",
+    "image": "SO-Kat-Bn-K3-f.png",
+    "combat": 0,
+    "defense": 6,
+    "movement": 0,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": "K3",
+    "scale": "II",
+    "frontStats": {
+      "attack": 0,
+      "defense": 6,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "近卫炮兵营",
+    "isUnknown": false,
+    "id": "SU16"
+  },
+  {
+    "name": "K3火箭炮营",
+    "image": "SO-Kat-Bn-K3-r.png",
+    "combat": 0,
+    "defense": 6,
+    "movement": 0,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": "K3",
+    "scale": "II",
+    "frontStats": {
+      "attack": 0,
+      "defense": 6,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "近卫炮兵营",
+    "isUnknown": false,
+    "id": "SU16R"
+  },
+  {
+    "name": "8空降旅",
+    "image": "SO-Para-Bde-8-f.png",
+    "combat": 3,
+    "defense": 6,
+    "movement": 9,
+    "type": "paratrooper",
+    "side": "Soviet",
+    "unitNum": 8,
+    "scale": "X",
+    "frontStats": {
+      "attack": 3,
+      "defense": 6,
+      "movement": 9
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "伞兵旅",
+    "isUnknown": false,
+    "id": "SU17"
+  },
+  {
+    "name": "8空降旅",
+    "image": "SO-Para-Bde-8-r.png",
+    "combat": 3,
+    "defense": 6,
+    "movement": 9,
+    "type": "paratrooper",
+    "side": "Soviet",
+    "unitNum": 8,
+    "scale": "X",
+    "frontStats": {
+      "attack": 3,
+      "defense": 6,
+      "movement": 9
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "伞兵旅",
+    "isUnknown": false,
+    "id": "SU17R"
+  },
+  {
+    "name": "201空降旅",
+    "image": "SO-Para-Bde-201-f.png",
+    "combat": 3,
+    "defense": 6,
+    "movement": 9,
+    "type": "paratrooper",
+    "side": "Soviet",
+    "unitNum": 201,
+    "scale": "X",
+    "frontStats": {
+      "attack": 3,
+      "defense": 6,
+      "movement": 9
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "伞兵旅",
+    "isUnknown": false,
+    "id": "SU18"
+  },
+  {
+    "name": "201空降旅",
+    "image": "SO-Para-Bde-201-r.png",
+    "combat": 3,
+    "defense": 6,
+    "movement": 9,
+    "type": "paratrooper",
+    "side": "Soviet",
+    "unitNum": 201,
+    "scale": "X",
+    "frontStats": {
+      "attack": 3,
+      "defense": 6,
+      "movement": 9
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "伞兵旅",
+    "isUnknown": false,
+    "id": "SU18R"
+  },
+  {
+    "name": "A空降旅",
+    "image": "SO-Para-Bde-A-f.png",
+    "combat": 0,
+    "defense": 0,
+    "movement": 0,
+    "type": "paratrooper",
+    "side": "Soviet",
+    "unitNum": "A",
+    "scale": "X",
+    "frontStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "伞兵旅",
+    "isUnknown": false,
+    "id": "SU19"
+  },
+  {
+    "name": "A空降旅",
+    "image": "SO-Para-Bde-A-r.png",
+    "combat": 0,
+    "defense": 0,
+    "movement": 0,
+    "type": "paratrooper",
+    "side": "Soviet",
+    "unitNum": "A",
+    "scale": "X",
+    "frontStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "伞兵旅",
+    "isUnknown": false,
+    "id": "SU19R"
+  },
+  {
+    "name": "B空降旅",
+    "image": "SO-Para-Bde-B-f.png",
+    "combat": 0,
+    "defense": 0,
+    "movement": 0,
+    "type": "paratrooper",
+    "side": "Soviet",
+    "unitNum": "B",
+    "scale": "X",
+    "frontStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "伞兵旅",
+    "isUnknown": false,
+    "id": "SU20"
+  },
+  {
+    "name": "B空降旅",
+    "image": "SO-Para-Bde-B-r.png",
+    "combat": 0,
+    "defense": 0,
+    "movement": 0,
+    "type": "paratrooper",
+    "side": "Soviet",
+    "unitNum": "B",
+    "scale": "X",
+    "frontStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "伞兵旅",
+    "isUnknown": false,
+    "id": "SU20R"
+  },
+  {
+    "name": "1滑雪营",
+    "image": "SO-Ski-Bn-1-f.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 5,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 1,
+    "scale": "II",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 5
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "滑雪步兵营",
+    "isUnknown": false,
+    "id": "SU21"
+  },
+  {
+    "name": "1滑雪营",
+    "image": "SO-Ski-Bn-1-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 5,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 1,
+    "scale": "II",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 5
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "滑雪步兵营",
+    "isUnknown": false,
+    "id": "SU21R"
+  },
+  {
+    "name": "2滑雪营",
+    "image": "SO-Ski-Bn-2-f.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 5,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 2,
+    "scale": "II",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 5
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "滑雪步兵营",
+    "isUnknown": false,
+    "id": "SU22"
+  },
+  {
+    "name": "2滑雪营",
+    "image": "SO-Ski-Bn-2-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 5,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 2,
+    "scale": "II",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 5
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "滑雪步兵营",
+    "isUnknown": false,
+    "id": "SU22R"
+  },
+  {
+    "name": "3滑雪营",
+    "image": "SO-Ski-Bn-3-f.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 5,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 3,
+    "scale": "II",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 5
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "滑雪步兵营",
+    "isUnknown": false,
+    "id": "SU23"
+  },
+  {
+    "name": "3滑雪营",
+    "image": "SO-Ski-Bn-3-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 5,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 3,
+    "scale": "II",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 5
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "滑雪步兵营",
+    "isUnknown": false,
+    "id": "SU23R"
+  },
+  {
+    "name": "4滑雪营",
+    "image": "SO-Ski-Bn-4-f.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 5,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 4,
+    "scale": "II",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 5
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "滑雪步兵营",
+    "isUnknown": false,
+    "id": "SU24"
+  },
+  {
+    "name": "4滑雪营",
+    "image": "SO-Ski-Bn-4-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 5,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 4,
+    "scale": "II",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 5
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "滑雪步兵营",
+    "isUnknown": false,
+    "id": "SU24R"
+  },
+  {
+    "name": "4坦克旅",
+    "image": "SO-Tk-Bde-4-r.png",
+    "combat": 3,
+    "defense": 9,
+    "movement": 2,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 4,
+    "scale": "X",
+    "frontStats": {
+      "attack": 3,
+      "defense": 9,
+      "movement": 2
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "坦克旅",
+    "isUnknown": false,
+    "id": "SU25R"
+  },
+  {
+    "name": "8坦克旅",
+    "image": "SO-Tk-Bde-8-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 8,
+    "scale": "X",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "坦克旅",
+    "isUnknown": false,
+    "id": "SU25R"
+  },
+  {
+    "name": "18坦克旅",
+    "image": "SO-Tk-Bde-18-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 18,
+    "scale": "X",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "坦克旅",
+    "isUnknown": false,
+    "id": "SU25R"
+  },
+  {
+    "name": "20坦克旅",
+    "image": "SO-Tk-Bde-20-r.png",
+    "combat": 3,
+    "defense": 9,
+    "movement": 2,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 20,
+    "scale": "X",
+    "frontStats": {
+      "attack": 3,
+      "defense": 9,
+      "movement": 2
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "坦克旅",
+    "isUnknown": false,
+    "id": "SU25R"
+  },
+  {
+    "name": "21坦克旅",
+    "image": "SO-Tk-Bde-21-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 21,
+    "scale": "X",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "坦克旅",
+    "isUnknown": false,
+    "id": "SU25R"
+  },
+  {
+    "name": "22坦克旅",
+    "image": "SO-Tk-Bde-22-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 22,
+    "scale": "X",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "坦克旅",
+    "isUnknown": false,
+    "id": "SU25R"
+  },
+  {
+    "name": "23坦克旅",
+    "image": "SO-Tk-Bde-23-r.png",
+    "combat": 3,
+    "defense": 9,
+    "movement": 2,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 23,
+    "scale": "X",
+    "frontStats": {
+      "attack": 3,
+      "defense": 9,
+      "movement": 2
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "坦克旅",
+    "isUnknown": false,
+    "id": "SU25R"
+  },
+  {
+    "name": "27坦克旅",
+    "image": "SO-Tk-Bde-27-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 5,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 27,
+    "scale": "X",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 5
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "坦克旅",
+    "isUnknown": false,
+    "id": "SU25R"
+  },
+  {
+    "name": "35坦克旅",
+    "image": "SO-Tk-Bde-35-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 8,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 35,
+    "scale": "X",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 8
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "坦克旅",
+    "isUnknown": false,
+    "id": "SU25R"
+  },
+  {
+    "name": "42a坦克旅",
+    "image": "SO-Tk-Bde-42a-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 8,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": "42a",
+    "scale": "X",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 8
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "坦克旅",
+    "isUnknown": false,
+    "id": "SU25R"
+  },
+  {
+    "name": "42坦克旅",
+    "image": "SO-Tk-Bde-42-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 8,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 42,
+    "scale": "X",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 8
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "坦克旅",
+    "isUnknown": false,
+    "id": "SU25R"
+  },
+  {
+    "name": "121坦克旅",
+    "image": "SO-Tk-Bde-121-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 4,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 121,
+    "scale": "X",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 4
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "坦克旅",
+    "isUnknown": false,
+    "id": "SU25R"
+  },
+  {
+    "name": "126坦克旅",
+    "image": "SO-Tk-Bde-126-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 126,
+    "scale": "X",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "坦克旅",
+    "isUnknown": false,
+    "id": "SU25R"
+  },
+  {
+    "name": "143坦克旅",
+    "image": "SO-Tk-Bde-143-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 5,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 143,
+    "scale": "X",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 5
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "坦克旅",
+    "isUnknown": false,
+    "id": "SU25R"
+  },
+  {
+    "name": "146坦克旅",
+    "image": "SO-Tk-Bde-146-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 146,
+    "scale": "X",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "坦克旅",
+    "isUnknown": false,
+    "id": "SU25R"
+  },
+  {
+    "name": "58坦克师",
+    "image": "SO-Tk-Div-58-r.png",
+    "combat": 3,
+    "defense": 9,
+    "movement": 6,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 58,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 9,
+      "movement": 6
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "坦克师",
+    "isUnknown": false,
+    "id": "SU25R"
+  },
+  {
+    "name": "108坦克师",
+    "image": "SO-Tk-Div-108-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 1,
+    "type": "infantry",
+    "side": "Soviet",
+    "unitNum": 108,
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 1
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "坦克师",
+    "isUnknown": false,
+    "id": "SU25R"
+  }
+]

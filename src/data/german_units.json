@@ -1,0 +1,3252 @@
+[
+  {
+    "name": "9A-20-6ID",
+    "image": "GE-InfDiv-v-9A-20-6ID-f.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 5,
+    "type": "infantry",
+    "side": "German",
+    "army": "9A",
+    "unitNum": "20-6ID",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 5
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "GE1"
+  },
+  {
+    "name": "9A-20-6ID",
+    "image": "GE-InfDiv-v-9A-20-6ID-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 5,
+    "type": "infantry",
+    "side": "German",
+    "army": "9A",
+    "unitNum": "20-6ID",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 5
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "GE1R"
+  },
+  {
+    "name": "9A-24-6ID",
+    "image": "GE-InfDiv-v-9A-24-6ID-f.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 5,
+    "type": "infantry",
+    "side": "German",
+    "army": "9A",
+    "unitNum": "24-6ID",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 5
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "GE2"
+  },
+  {
+    "name": "9A-24-6ID",
+    "image": "GE-InfDiv-v-9A-24-6ID-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 5,
+    "type": "infantry",
+    "side": "German",
+    "army": "9A",
+    "unitNum": "24-6ID",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 5
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "GE2R"
+  },
+  {
+    "name": "9A-25-6ID",
+    "image": "GE-InfDiv-v-9A-25-6ID-f.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 5,
+    "type": "infantry",
+    "side": "German",
+    "army": "9A",
+    "unitNum": "25-6ID",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 5
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "GE3"
+  },
+  {
+    "name": "9A-25-6ID",
+    "image": "GE-InfDiv-v-9A-25-6ID-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 5,
+    "type": "infantry",
+    "side": "German",
+    "army": "9A",
+    "unitNum": "25-6ID",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 5
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "GE3R"
+  },
+  {
+    "name": "9A-25-11ID",
+    "image": "GE-InfDiv-v-9A-25-11ID-f.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 5,
+    "type": "infantry",
+    "side": "German",
+    "army": "9A",
+    "unitNum": "25-11ID",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 5
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "GE4"
+  },
+  {
+    "name": "9A-25-11ID",
+    "image": "GE-InfDiv-v-9A-25-11ID-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 5,
+    "type": "infantry",
+    "side": "German",
+    "army": "9A",
+    "unitNum": "25-11ID",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 5
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "GE4R"
+  },
+  {
+    "name": "9A-25-3ID",
+    "image": "GE-InfDiv-v-9A-25-3ID-f.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 5,
+    "type": "infantry",
+    "side": "German",
+    "army": "9A",
+    "unitNum": "25-3ID",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 5
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "GE5"
+  },
+  {
+    "name": "9A-25-3ID",
+    "image": "GE-InfDiv-v-9A-25-3ID-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 5,
+    "type": "infantry",
+    "side": "German",
+    "army": "9A",
+    "unitNum": "25-3ID",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 5
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "GE5R"
+  },
+  {
+    "name": "9A-25-6ID",
+    "image": "GE-InfDiv-v-9A-25-6ID-f.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 5,
+    "type": "infantry",
+    "side": "German",
+    "army": "9A",
+    "unitNum": "25-6ID",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 5
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "GE6"
+  },
+  {
+    "name": "9A-25-6ID",
+    "image": "GE-InfDiv-v-9A-25-6ID-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 5,
+    "type": "infantry",
+    "side": "German",
+    "army": "9A",
+    "unitNum": "25-6ID",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 5
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "GE6R"
+  },
+  {
+    "name": "Opt-8-11ID",
+    "image": "GE-InfDiv-v-Opt-8-11ID-f.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 5,
+    "type": "infantry",
+    "side": "German",
+    "army": "Opt",
+    "unitNum": "8-11ID",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 5
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "GE7"
+  },
+  {
+    "name": "Opt-8-11ID",
+    "image": "GE-InfDiv-v-Opt-8-11ID-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 5,
+    "type": "infantry",
+    "side": "German",
+    "army": "Opt",
+    "unitNum": "8-11ID",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 5
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "GE7R"
+  },
+  {
+    "name": "Opt-2-99ID",
+    "image": "GE-InfDiv-v-Opt-2-99ID-f.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 5,
+    "type": "infantry",
+    "side": "German",
+    "army": "Opt",
+    "unitNum": "2-99ID",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 5
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "GE8"
+  },
+  {
+    "name": "Opt-2-99ID",
+    "image": "GE-InfDiv-v-Opt-2-99ID-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 5,
+    "type": "infantry",
+    "side": "German",
+    "army": "Opt",
+    "unitNum": "2-99ID",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 5
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "GE8R"
+  },
+  {
+    "name": "Opt-3-39ID",
+    "image": "GE-InfDiv-v-Opt-3-39ID-f.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 5,
+    "type": "infantry",
+    "side": "German",
+    "army": "Opt",
+    "unitNum": "3-39ID",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 5
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "GE9"
+  },
+  {
+    "name": "Opt-3-39ID",
+    "image": "GE-InfDiv-v-Opt-3-39ID-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 5,
+    "type": "infantry",
+    "side": "German",
+    "army": "Opt",
+    "unitNum": "3-39ID",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 5
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "步兵师",
+    "isUnknown": false,
+    "id": "GE9R"
+  },
+  {
+    "name": "900MI摩托化步兵",
+    "image": "GE-MotInfBde-900PzA-900MI-f.png",
+    "combat": 3,
+    "defense": 7,
+    "movement": 7,
+    "type": "infantry",
+    "side": "German",
+    "army": "900PzA",
+    "unitNum": "900MI",
+    "scale": "-",
+    "frontStats": {
+      "attack": 3,
+      "defense": 7,
+      "movement": 7
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "摩托化步兵旅",
+    "isUnknown": false,
+    "id": "GE10"
+  },
+  {
+    "name": "900MI摩托化步兵",
+    "image": "GE-MotInfBde-900PzA-900MI-r.png",
+    "combat": 3,
+    "defense": 7,
+    "movement": 7,
+    "type": "infantry",
+    "side": "German",
+    "army": "900PzA",
+    "unitNum": "900MI",
+    "scale": "-",
+    "frontStats": {
+      "attack": 3,
+      "defense": 7,
+      "movement": 7
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "摩托化步兵旅",
+    "isUnknown": false,
+    "id": "GE10R"
+  },
+  {
+    "name": "10MI摩托化步兵",
+    "image": "GE-MotInfDiv-2PzA-10MI-f.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 8,
+    "type": "infantry",
+    "side": "German",
+    "army": "2PzA",
+    "unitNum": "10MI",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 8
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "摩托化步兵师",
+    "isUnknown": false,
+    "id": "GE11"
+  },
+  {
+    "name": "10MI摩托化步兵",
+    "image": "GE-MotInfDiv-2PzA-10MI-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 8,
+    "type": "infantry",
+    "side": "German",
+    "army": "2PzA",
+    "unitNum": "10MI",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 8
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "摩托化步兵师",
+    "isUnknown": false,
+    "id": "GE11R"
+  },
+  {
+    "name": "16MI摩托化步兵",
+    "image": "GE-MotInfDiv-2PzA-16MI-f.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 8,
+    "type": "infantry",
+    "side": "German",
+    "army": "2PzA",
+    "unitNum": "16MI",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 8
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "摩托化步兵师",
+    "isUnknown": false,
+    "id": "GE12"
+  },
+  {
+    "name": "16MI摩托化步兵",
+    "image": "GE-MotInfDiv-2PzA-16MI-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 8,
+    "type": "infantry",
+    "side": "German",
+    "army": "2PzA",
+    "unitNum": "16MI",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 8
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "摩托化步兵师",
+    "isUnknown": false,
+    "id": "GE12R"
+  },
+  {
+    "name": "25MI摩托化步兵",
+    "image": "GE-MotInfDiv-2PzA-25MI-f.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 8,
+    "type": "infantry",
+    "side": "German",
+    "army": "2PzA",
+    "unitNum": "25MI",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 8
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "摩托化步兵师",
+    "isUnknown": false,
+    "id": "GE13"
+  },
+  {
+    "name": "25MI摩托化步兵",
+    "image": "GE-MotInfDiv-2PzA-25MI-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 8,
+    "type": "infantry",
+    "side": "German",
+    "army": "2PzA",
+    "unitNum": "25MI",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 8
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "摩托化步兵师",
+    "isUnknown": false,
+    "id": "GE13R"
+  },
+  {
+    "name": "29MI摩托化步兵",
+    "image": "GE-MotInfDiv-2PzA-29MI-f.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 8,
+    "type": "infantry",
+    "side": "German",
+    "army": "2PzA",
+    "unitNum": "29MI",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 8
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "摩托化步兵师",
+    "isUnknown": false,
+    "id": "GE14"
+  },
+  {
+    "name": "29MI摩托化步兵",
+    "image": "GE-MotInfDiv-2PzA-29MI-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 8,
+    "type": "infantry",
+    "side": "German",
+    "army": "2PzA",
+    "unitNum": "29MI",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 8
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "摩托化步兵师",
+    "isUnknown": false,
+    "id": "GE14R"
+  },
+  {
+    "name": "14MI摩托化步兵",
+    "image": "GE-MotInfDiv-2PzA-14MI-f.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 8,
+    "type": "infantry",
+    "side": "German",
+    "army": "2PzA",
+    "unitNum": "14MI",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 8
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "摩托化步兵师",
+    "isUnknown": false,
+    "id": "GE15"
+  },
+  {
+    "name": "14MI摩托化步兵",
+    "image": "GE-MotInfDiv-2PzA-14MI-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 8,
+    "type": "infantry",
+    "side": "German",
+    "army": "2PzA",
+    "unitNum": "14MI",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 8
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "摩托化步兵师",
+    "isUnknown": false,
+    "id": "GE15R"
+  },
+  {
+    "name": "36MI摩托化步兵",
+    "image": "GE-MotInfDiv-3PzA-36MI-f.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 8,
+    "type": "infantry",
+    "side": "German",
+    "army": "3PzA",
+    "unitNum": "36MI",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 8
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "摩托化步兵师",
+    "isUnknown": false,
+    "id": "GE16"
+  },
+  {
+    "name": "36MI摩托化步兵",
+    "image": "GE-MotInfDiv-3PzA-36MI-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 8,
+    "type": "infantry",
+    "side": "German",
+    "army": "3PzA",
+    "unitNum": "36MI",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 8
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "摩托化步兵师",
+    "isUnknown": false,
+    "id": "GE16R"
+  },
+  {
+    "name": "3MI摩托化步兵",
+    "image": "GE-MotInfDiv-4PzA-3MI-f.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 8,
+    "type": "infantry",
+    "side": "German",
+    "army": "4PzA",
+    "unitNum": "3MI",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 8
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "摩托化步兵师",
+    "isUnknown": false,
+    "id": "GE17"
+  },
+  {
+    "name": "3MI摩托化步兵",
+    "image": "GE-MotInfDiv-4PzA-3MI-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 8,
+    "type": "infantry",
+    "side": "German",
+    "army": "4PzA",
+    "unitNum": "3MI",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 8
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "摩托化步兵师",
+    "isUnknown": false,
+    "id": "GE17R"
+  },
+  {
+    "name": "2PzA-1",
+    "image": "GE-MotnfKG-2PzA-1-f.png",
+    "combat": 3,
+    "defense": 6,
+    "movement": 9,
+    "type": "infantry",
+    "side": "German",
+    "army": "2PzA",
+    "unitNum": 1,
+    "scale": "X",
+    "frontStats": {
+      "attack": 3,
+      "defense": 6,
+      "movement": 9
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "摩托化战斗群",
+    "isUnknown": false,
+    "id": "GE18"
+  },
+  {
+    "name": "2PzA-1",
+    "image": "GE-MotnfKG-2PzA-1-r.png",
+    "combat": 3,
+    "defense": 6,
+    "movement": 9,
+    "type": "infantry",
+    "side": "German",
+    "army": "2PzA",
+    "unitNum": 1,
+    "scale": "X",
+    "frontStats": {
+      "attack": 3,
+      "defense": 6,
+      "movement": 9
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "摩托化战斗群",
+    "isUnknown": false,
+    "id": "GE18R"
+  },
+  {
+    "name": "3PzA-1",
+    "image": "GE-MotnfKG-3PzA-1-f.png",
+    "combat": 3,
+    "defense": 6,
+    "movement": 9,
+    "type": "infantry",
+    "side": "German",
+    "army": "3PzA",
+    "unitNum": 1,
+    "scale": "X",
+    "frontStats": {
+      "attack": 3,
+      "defense": 6,
+      "movement": 9
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "摩托化战斗群",
+    "isUnknown": false,
+    "id": "GE19"
+  },
+  {
+    "name": "3PzA-1",
+    "image": "GE-MotnfKG-3PzA-1-r.png",
+    "combat": 3,
+    "defense": 6,
+    "movement": 9,
+    "type": "infantry",
+    "side": "German",
+    "army": "3PzA",
+    "unitNum": 1,
+    "scale": "X",
+    "frontStats": {
+      "attack": 3,
+      "defense": 6,
+      "movement": 9
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "摩托化战斗群",
+    "isUnknown": false,
+    "id": "GE19R"
+  },
+  {
+    "name": "4PzA-1",
+    "image": "GE-MotnfKG-4PzA-1-f.png",
+    "combat": 3,
+    "defense": 6,
+    "movement": 9,
+    "type": "infantry",
+    "side": "German",
+    "army": "4PzA",
+    "unitNum": 1,
+    "scale": "X",
+    "frontStats": {
+      "attack": 3,
+      "defense": 6,
+      "movement": 9
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "摩托化战斗群",
+    "isUnknown": false,
+    "id": "GE20"
+  },
+  {
+    "name": "4PzA-1",
+    "image": "GE-MotnfKG-4PzA-1-r.png",
+    "combat": 3,
+    "defense": 6,
+    "movement": 9,
+    "type": "infantry",
+    "side": "German",
+    "army": "4PzA",
+    "unitNum": 1,
+    "scale": "X",
+    "frontStats": {
+      "attack": 3,
+      "defense": 6,
+      "movement": 9
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "摩托化战斗群",
+    "isUnknown": false,
+    "id": "GE20R"
+  },
+  {
+    "name": "2PzA-GrD",
+    "image": "GE-MotnfRegt-2PzA-GrD-f.png",
+    "combat": 3,
+    "defense": 7,
+    "movement": 7,
+    "type": "infantry",
+    "side": "German",
+    "army": "2PzA",
+    "unitNum": "GrD",
+    "scale": "X",
+    "frontStats": {
+      "attack": 3,
+      "defense": 7,
+      "movement": 7
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "摩托化步兵团",
+    "isUnknown": false,
+    "id": "GE21"
+  },
+  {
+    "name": "2PzA-GrD",
+    "image": "GE-MotnfRegt-2PzA-GrD-r.png",
+    "combat": 3,
+    "defense": 7,
+    "movement": 7,
+    "type": "infantry",
+    "side": "German",
+    "army": "2PzA",
+    "unitNum": "GrD",
+    "scale": "X",
+    "frontStats": {
+      "attack": 3,
+      "defense": 7,
+      "movement": 7
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "摩托化步兵团",
+    "isUnknown": false,
+    "id": "GE21R"
+  },
+  {
+    "name": "3Pz装甲师",
+    "image": "GE-PzDiv-v-2PzA-3Pz-f.png",
+    "combat": 4,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "2PzA",
+    "unitNum": "3Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "装甲师",
+    "isUnknown": false,
+    "id": "GE22"
+  },
+  {
+    "name": "3Pz装甲师",
+    "image": "GE-PzDiv-v-2PzA-3Pz-r.png",
+    "combat": 4,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "2PzA",
+    "unitNum": "3Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "装甲师",
+    "isUnknown": false,
+    "id": "GE22R"
+  },
+  {
+    "name": "3Pz装甲师",
+    "image": "GE-PzDiv-v-2PzA-3Pz-r.png",
+    "combat": 0,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "2PzA",
+    "unitNum": "3Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 8
+    },
+    "isReduced": true,
+    "note": "装甲师（减员后）",
+    "isUnknown": false,
+    "id": "GE23R"
+  },
+  {
+    "name": "4Pz装甲师",
+    "image": "GE-PzDiv-v-2PzA-4Pz-f.png",
+    "combat": 4,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "2PzA",
+    "unitNum": "4Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "装甲师",
+    "isUnknown": false,
+    "id": "GE23"
+  },
+  {
+    "name": "4Pz装甲师",
+    "image": "GE-PzDiv-v-2PzA-4Pz-r.png",
+    "combat": 4,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "2PzA",
+    "unitNum": "4Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "装甲师",
+    "isUnknown": false,
+    "id": "GE23R"
+  },
+  {
+    "name": "4Pz装甲师",
+    "image": "GE-PzDiv-v-2PzA-4Pz-r.png",
+    "combat": 0,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "2PzA",
+    "unitNum": "4Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 8
+    },
+    "isReduced": true,
+    "note": "装甲师（减员后）",
+    "isUnknown": false,
+    "id": "GE24R"
+  },
+  {
+    "name": "9Pz装甲师",
+    "image": "GE-PzDiv-v-2PzA-9Pz-f.png",
+    "combat": 4,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "2PzA",
+    "unitNum": "9Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "装甲师",
+    "isUnknown": false,
+    "id": "GE24"
+  },
+  {
+    "name": "9Pz装甲师",
+    "image": "GE-PzDiv-v-2PzA-9Pz-r.png",
+    "combat": 4,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "2PzA",
+    "unitNum": "9Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "装甲师",
+    "isUnknown": false,
+    "id": "GE24R"
+  },
+  {
+    "name": "9Pz装甲师",
+    "image": "GE-PzDiv-v-2PzA-9Pz-r.png",
+    "combat": 0,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "2PzA",
+    "unitNum": "9Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 8
+    },
+    "isReduced": true,
+    "note": "装甲师（减员后）",
+    "isUnknown": false,
+    "id": "GE25R"
+  },
+  {
+    "name": "17Pz装甲师",
+    "image": "GE-PzDiv-v-2PzA-17Pz-f.png",
+    "combat": 4,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "2PzA",
+    "unitNum": "17Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "装甲师",
+    "isUnknown": false,
+    "id": "GE25"
+  },
+  {
+    "name": "17Pz装甲师",
+    "image": "GE-PzDiv-v-2PzA-17Pz-r.png",
+    "combat": 4,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "2PzA",
+    "unitNum": "17Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "装甲师",
+    "isUnknown": false,
+    "id": "GE25R"
+  },
+  {
+    "name": "17Pz装甲师",
+    "image": "GE-PzDiv-v-2PzA-17Pz-r.png",
+    "combat": 0,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "2PzA",
+    "unitNum": "17Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 8
+    },
+    "isReduced": true,
+    "note": "装甲师（减员后）",
+    "isUnknown": false,
+    "id": "GE26R"
+  },
+  {
+    "name": "18Pz装甲师",
+    "image": "GE-PzDiv-v-2PzA-18Pz-f.png",
+    "combat": 4,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "2PzA",
+    "unitNum": "18Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "装甲师",
+    "isUnknown": false,
+    "id": "GE26"
+  },
+  {
+    "name": "18Pz装甲师",
+    "image": "GE-PzDiv-v-2PzA-18Pz-r.png",
+    "combat": 4,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "2PzA",
+    "unitNum": "18Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "装甲师",
+    "isUnknown": false,
+    "id": "GE26R"
+  },
+  {
+    "name": "18Pz装甲师",
+    "image": "GE-PzDiv-v-2PzA-18Pz-r.png",
+    "combat": 0,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "2PzA",
+    "unitNum": "18Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 8
+    },
+    "isReduced": true,
+    "note": "装甲师（减员后）",
+    "isUnknown": false,
+    "id": "GE27R"
+  },
+  {
+    "name": "1Pz装甲师",
+    "image": "GE-PzDiv-v-3PzA-1Pz-f.png",
+    "combat": 4,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "3PzA",
+    "unitNum": "1Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "装甲师",
+    "isUnknown": false,
+    "id": "GE27"
+  },
+  {
+    "name": "1Pz装甲师",
+    "image": "GE-PzDiv-v-3PzA-1Pz-r.png",
+    "combat": 4,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "3PzA",
+    "unitNum": "1Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "装甲师",
+    "isUnknown": false,
+    "id": "GE27R"
+  },
+  {
+    "name": "1Pz装甲师",
+    "image": "GE-PzDiv-v-3PzA-1Pz-r.png",
+    "combat": 0,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "3PzA",
+    "unitNum": "1Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 8
+    },
+    "isReduced": true,
+    "note": "装甲师（减员后）",
+    "isUnknown": false,
+    "id": "GE28R"
+  },
+  {
+    "name": "6Pz装甲师",
+    "image": "GE-PzDiv-v-3PzA-6Pz-f.png",
+    "combat": 4,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "3PzA",
+    "unitNum": "6Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "装甲师",
+    "isUnknown": false,
+    "id": "GE28"
+  },
+  {
+    "name": "6Pz装甲师",
+    "image": "GE-PzDiv-v-3PzA-6Pz-r.png",
+    "combat": 4,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "3PzA",
+    "unitNum": "6Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "装甲师",
+    "isUnknown": false,
+    "id": "GE28R"
+  },
+  {
+    "name": "6Pz装甲师",
+    "image": "GE-PzDiv-v-3PzA-6Pz-r.png",
+    "combat": 0,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "3PzA",
+    "unitNum": "6Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 8
+    },
+    "isReduced": true,
+    "note": "装甲师（减员后）",
+    "isUnknown": false,
+    "id": "GE29R"
+  },
+  {
+    "name": "7Pz装甲师",
+    "image": "GE-PzDiv-v-3PzA-7Pz-f.png",
+    "combat": 4,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "3PzA",
+    "unitNum": "7Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "装甲师",
+    "isUnknown": false,
+    "id": "GE29"
+  },
+  {
+    "name": "7Pz装甲师",
+    "image": "GE-PzDiv-v-3PzA-7Pz-r.png",
+    "combat": 4,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "3PzA",
+    "unitNum": "7Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "装甲师",
+    "isUnknown": false,
+    "id": "GE29R"
+  },
+  {
+    "name": "7Pz装甲师",
+    "image": "GE-PzDiv-v-3PzA-7Pz-r.png",
+    "combat": 0,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "3PzA",
+    "unitNum": "7Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 8
+    },
+    "isReduced": true,
+    "note": "装甲师（减员后）",
+    "isUnknown": false,
+    "id": "GE30R"
+  },
+  {
+    "name": "19Pz装甲师",
+    "image": "GE-PzDiv-v-4A-19-Pz-f.png",
+    "combat": 4,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "4A",
+    "unitNum": "19Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "装甲师",
+    "isUnknown": false,
+    "id": "GE30"
+  },
+  {
+    "name": "19Pz装甲师",
+    "image": "GE-PzDiv-v-4A-19-Pz-r.png",
+    "combat": 4,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "4A",
+    "unitNum": "19Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "装甲师",
+    "isUnknown": false,
+    "id": "GE30R"
+  },
+  {
+    "name": "19Pz装甲师",
+    "image": "GE-PzDiv-v-4A-19-Pz-r.png",
+    "combat": 0,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "4A",
+    "unitNum": "19Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 8
+    },
+    "isReduced": true,
+    "note": "装甲师（减员后）",
+    "isUnknown": false,
+    "id": "GE31R"
+  },
+  {
+    "name": "2Pz装甲师",
+    "image": "GE-PzDiv-v-4PzA-2Pz-f.png",
+    "combat": 4,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "4PzA",
+    "unitNum": "2Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "装甲师",
+    "isUnknown": false,
+    "id": "GE31"
+  },
+  {
+    "name": "2Pz装甲师",
+    "image": "GE-PzDiv-v-4PzA-2Pz-r.png",
+    "combat": 4,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "4PzA",
+    "unitNum": "2Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "装甲师",
+    "isUnknown": false,
+    "id": "GE31R"
+  },
+  {
+    "name": "2Pz装甲师",
+    "image": "GE-PzDiv-v-4PzA-2Pz-r.png",
+    "combat": 0,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "4PzA",
+    "unitNum": "2Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 8
+    },
+    "isReduced": true,
+    "note": "装甲师（减员后）",
+    "isUnknown": false,
+    "id": "GE32R"
+  },
+  {
+    "name": "5Pz装甲师",
+    "image": "GE-PzDiv-v-4PzA-5Pz-f.png",
+    "combat": 4,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "4PzA",
+    "unitNum": "5Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "装甲师",
+    "isUnknown": false,
+    "id": "GE32"
+  },
+  {
+    "name": "5Pz装甲师",
+    "image": "GE-PzDiv-v-4PzA-5Pz-r.png",
+    "combat": 4,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "4PzA",
+    "unitNum": "5Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "装甲师",
+    "isUnknown": false,
+    "id": "GE32R"
+  },
+  {
+    "name": "5Pz装甲师",
+    "image": "GE-PzDiv-v-4PzA-5Pz-r.png",
+    "combat": 0,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "4PzA",
+    "unitNum": "5Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 8
+    },
+    "isReduced": true,
+    "note": "装甲师（减员后）",
+    "isUnknown": false,
+    "id": "GE33R"
+  },
+  {
+    "name": "10Pz装甲师",
+    "image": "GE-PzDiv-v-4PzA-10Pz-f.png",
+    "combat": 4,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "4PzA",
+    "unitNum": "10Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "装甲师",
+    "isUnknown": false,
+    "id": "GE33"
+  },
+  {
+    "name": "10Pz装甲师",
+    "image": "GE-PzDiv-v-4PzA-10Pz-r.png",
+    "combat": 4,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "4PzA",
+    "unitNum": "10Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "装甲师",
+    "isUnknown": false,
+    "id": "GE33R"
+  },
+  {
+    "name": "10Pz装甲师",
+    "image": "GE-PzDiv-v-4PzA-10Pz-r.png",
+    "combat": 0,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "4PzA",
+    "unitNum": "10Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 8
+    },
+    "isReduced": true,
+    "note": "装甲师（减员后）",
+    "isUnknown": false,
+    "id": "GE34R"
+  },
+  {
+    "name": "11Pz装甲师",
+    "image": "GE-PzDiv-v-4PzA-11Pz-f.png",
+    "combat": 4,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "4PzA",
+    "unitNum": "11Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "装甲师",
+    "isUnknown": false,
+    "id": "GE34"
+  },
+  {
+    "name": "11Pz装甲师",
+    "image": "GE-PzDiv-v-4PzA-11Pz-r.png",
+    "combat": 4,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "4PzA",
+    "unitNum": "11Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "装甲师",
+    "isUnknown": false,
+    "id": "GE34R"
+  },
+  {
+    "name": "11Pz装甲师",
+    "image": "GE-PzDiv-v-4PzA-11Pz-r.png",
+    "combat": 0,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "4PzA",
+    "unitNum": "11Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 8
+    },
+    "isReduced": true,
+    "note": "装甲师（减员后）",
+    "isUnknown": false,
+    "id": "GE35R"
+  },
+  {
+    "name": "20Pz装甲师",
+    "image": "GE-PzDiv-v-4PzA-20Pz-f.png",
+    "combat": 4,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "4PzA",
+    "unitNum": "20Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "装甲师",
+    "isUnknown": false,
+    "id": "GE35"
+  },
+  {
+    "name": "20Pz装甲师",
+    "image": "GE-PzDiv-v-4PzA-20Pz-r.png",
+    "combat": 4,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "4PzA",
+    "unitNum": "20Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 4,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "装甲师",
+    "isUnknown": false,
+    "id": "GE35R"
+  },
+  {
+    "name": "20Pz装甲师",
+    "image": "GE-PzDiv-v-4PzA-20Pz-r.png",
+    "combat": 0,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "4PzA",
+    "unitNum": "20Pz",
+    "scale": "XX",
+    "frontStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 8
+    },
+    "isReduced": true,
+    "note": "装甲师（减员后）",
+    "isUnknown": false,
+    "id": "GE36R"
+  },
+  {
+    "name": "2PzA-1",
+    "image": "GE-PzK-G-2PzA-1-f.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 8,
+    "type": "armor",
+    "side": "German",
+    "army": "2PzA",
+    "unitNum": 1,
+    "scale": "X",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 8
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "装甲掷弹兵战斗群",
+    "isUnknown": false,
+    "id": "GE36"
+  },
+  {
+    "name": "2PzA-1",
+    "image": "GE-PzK-G-2PzA-1-r.png",
+    "combat": 3,
+    "defense": 8,
+    "movement": 8,
+    "type": "armor",
+    "side": "German",
+    "army": "2PzA",
+    "unitNum": 1,
+    "scale": "X",
+    "frontStats": {
+      "attack": 3,
+      "defense": 8,
+      "movement": 8
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "装甲掷弹兵战斗群",
+    "isUnknown": false,
+    "id": "GE36R"
+  },
+  {
+    "name": "3PzA-1",
+    "image": "GE-PzK-G-3PzA-1-f.png",
+    "combat": 3,
+    "defense": 7,
+    "movement": 7,
+    "type": "armor",
+    "side": "German",
+    "army": "3PzA",
+    "unitNum": 1,
+    "scale": "X",
+    "frontStats": {
+      "attack": 3,
+      "defense": 7,
+      "movement": 7
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "装甲掷弹兵战斗群",
+    "isUnknown": false,
+    "id": "GE37"
+  },
+  {
+    "name": "3PzA-1",
+    "image": "GE-PzK-G-3PzA-1-r.png",
+    "combat": 3,
+    "defense": 7,
+    "movement": 7,
+    "type": "armor",
+    "side": "German",
+    "army": "3PzA",
+    "unitNum": 1,
+    "scale": "X",
+    "frontStats": {
+      "attack": 3,
+      "defense": 7,
+      "movement": 7
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "装甲掷弹兵战斗群",
+    "isUnknown": false,
+    "id": "GE37R"
+  },
+  {
+    "name": "4A-1",
+    "image": "GE-PzK-G-4A-1-f.png",
+    "combat": 0,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "4A",
+    "unitNum": 1,
+    "scale": "X",
+    "frontStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "装甲掷弹兵战斗群",
+    "isUnknown": false,
+    "id": "GE38"
+  },
+  {
+    "name": "4A-1",
+    "image": "GE-PzK-G-4A-1-r.png",
+    "combat": 0,
+    "defense": 0,
+    "movement": 0,
+    "type": "armor",
+    "side": "German",
+    "army": "4A",
+    "unitNum": 1,
+    "scale": "X",
+    "frontStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "装甲掷弹兵战斗群",
+    "isUnknown": false,
+    "id": "GE38R"
+  },
+  {
+    "name": "4PzA-1",
+    "image": "GE-PzK-G-4PzA-1-f.png",
+    "combat": 3,
+    "defense": 7,
+    "movement": 7,
+    "type": "armor",
+    "side": "German",
+    "army": "4PzA",
+    "unitNum": 1,
+    "scale": "X",
+    "frontStats": {
+      "attack": 3,
+      "defense": 7,
+      "movement": 7
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "装甲掷弹兵战斗群",
+    "isUnknown": false,
+    "id": "GE39"
+  },
+  {
+    "name": "4PzA-1",
+    "image": "GE-PzK-G-4PzA-1-r.png",
+    "combat": 3,
+    "defense": 7,
+    "movement": 7,
+    "type": "armor",
+    "side": "German",
+    "army": "4PzA",
+    "unitNum": 1,
+    "scale": "X",
+    "frontStats": {
+      "attack": 3,
+      "defense": 7,
+      "movement": 7
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "装甲掷弹兵战斗群",
+    "isUnknown": false,
+    "id": "GE39R"
+  },
+  {
+    "name": "2A补给线",
+    "image": "GE-Supply-2A-A-f.png",
+    "combat": 0,
+    "defense": 10,
+    "movement": 0,
+    "type": "infantry",
+    "side": "German",
+    "army": "2A",
+    "unitNum": "A",
+    "scale": "-",
+    "frontStats": {
+      "attack": 0,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "补给单位",
+    "isUnknown": false,
+    "id": "GE40"
+  },
+  {
+    "name": "2A补给线",
+    "image": "GE-Supply-2A-A-r.png",
+    "combat": 0,
+    "defense": 10,
+    "movement": 0,
+    "type": "infantry",
+    "side": "German",
+    "army": "2A",
+    "unitNum": "A",
+    "scale": "-",
+    "frontStats": {
+      "attack": 0,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "补给单位",
+    "isUnknown": false,
+    "id": "GE40R"
+  },
+  {
+    "name": "2A补给线",
+    "image": "GE-Supply-2A-A-r.png",
+    "combat": 0,
+    "defense": 10,
+    "movement": 0,
+    "type": "infantry",
+    "side": "German",
+    "army": "2A",
+    "unitNum": "A",
+    "scale": "-",
+    "frontStats": {
+      "attack": 0,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "补给单位（减员后）",
+    "isUnknown": false,
+    "id": "GE41R"
+  },
+  {
+    "name": "2A补给线",
+    "image": "GE-Supply-2A-B-f.png",
+    "combat": 0,
+    "defense": 10,
+    "movement": 0,
+    "type": "infantry",
+    "side": "German",
+    "army": "2A",
+    "unitNum": "B",
+    "scale": "-",
+    "frontStats": {
+      "attack": 0,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "补给单位",
+    "isUnknown": false,
+    "id": "GE41"
+  },
+  {
+    "name": "2A补给线",
+    "image": "GE-Supply-2A-B-r.png",
+    "combat": 0,
+    "defense": 10,
+    "movement": 0,
+    "type": "infantry",
+    "side": "German",
+    "army": "2A",
+    "unitNum": "B",
+    "scale": "-",
+    "frontStats": {
+      "attack": 0,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "补给单位",
+    "isUnknown": false,
+    "id": "GE41R"
+  },
+  {
+    "name": "2A补给线",
+    "image": "GE-Supply-2A-B-r.png",
+    "combat": 0,
+    "defense": 10,
+    "movement": 0,
+    "type": "infantry",
+    "side": "German",
+    "army": "2A",
+    "unitNum": "B",
+    "scale": "-",
+    "frontStats": {
+      "attack": 0,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "补给单位（减员后）",
+    "isUnknown": false,
+    "id": "GE42R"
+  },
+  {
+    "name": "2PzA补给线",
+    "image": "GE-Supply-2PzA-A-f.png",
+    "combat": 0,
+    "defense": 10,
+    "movement": 0,
+    "type": "infantry",
+    "side": "German",
+    "army": "2PzA",
+    "unitNum": "A",
+    "scale": "-",
+    "frontStats": {
+      "attack": 0,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "补给单位",
+    "isUnknown": false,
+    "id": "GE42"
+  },
+  {
+    "name": "2PzA补给线",
+    "image": "GE-Supply-2PzA-A-r.png",
+    "combat": 0,
+    "defense": 10,
+    "movement": 0,
+    "type": "infantry",
+    "side": "German",
+    "army": "2PzA",
+    "unitNum": "A",
+    "scale": "-",
+    "frontStats": {
+      "attack": 0,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "补给单位",
+    "isUnknown": false,
+    "id": "GE42R"
+  },
+  {
+    "name": "2PzA补给线",
+    "image": "GE-Supply-2PzA-A-r.png",
+    "combat": 0,
+    "defense": 10,
+    "movement": 0,
+    "type": "infantry",
+    "side": "German",
+    "army": "2PzA",
+    "unitNum": "A",
+    "scale": "-",
+    "frontStats": {
+      "attack": 0,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "补给单位（减员后）",
+    "isUnknown": false,
+    "id": "GE43R"
+  },
+  {
+    "name": "2PzA补给线",
+    "image": "GE-Supply-2PzA-B-f.png",
+    "combat": 0,
+    "defense": 10,
+    "movement": 0,
+    "type": "infantry",
+    "side": "German",
+    "army": "2PzA",
+    "unitNum": "B",
+    "scale": "-",
+    "frontStats": {
+      "attack": 0,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "补给单位",
+    "isUnknown": false,
+    "id": "GE43"
+  },
+  {
+    "name": "2PzA补给线",
+    "image": "GE-Supply-2PzA-B-r.png",
+    "combat": 0,
+    "defense": 10,
+    "movement": 0,
+    "type": "infantry",
+    "side": "German",
+    "army": "2PzA",
+    "unitNum": "B",
+    "scale": "-",
+    "frontStats": {
+      "attack": 0,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "补给单位",
+    "isUnknown": false,
+    "id": "GE43R"
+  },
+  {
+    "name": "2PzA补给线",
+    "image": "GE-Supply-2PzA-B-r.png",
+    "combat": 0,
+    "defense": 10,
+    "movement": 0,
+    "type": "infantry",
+    "side": "German",
+    "army": "2PzA",
+    "unitNum": "B",
+    "scale": "-",
+    "frontStats": {
+      "attack": 0,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "补给单位（减员后）",
+    "isUnknown": false,
+    "id": "GE44R"
+  },
+  {
+    "name": "2PzA补给线",
+    "image": "GE-Supply-2PzA-C-f.png",
+    "combat": 0,
+    "defense": 10,
+    "movement": 0,
+    "type": "infantry",
+    "side": "German",
+    "army": "2PzA",
+    "unitNum": "C",
+    "scale": "-",
+    "frontStats": {
+      "attack": 0,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "补给单位",
+    "isUnknown": false,
+    "id": "GE44"
+  },
+  {
+    "name": "2PzA补给线",
+    "image": "GE-Supply-2PzA-C-r.png",
+    "combat": 0,
+    "defense": 10,
+    "movement": 0,
+    "type": "infantry",
+    "side": "German",
+    "army": "2PzA",
+    "unitNum": "C",
+    "scale": "-",
+    "frontStats": {
+      "attack": 0,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "补给单位",
+    "isUnknown": false,
+    "id": "GE44R"
+  },
+  {
+    "name": "2PzA补给线",
+    "image": "GE-Supply-2PzA-C-r.png",
+    "combat": 0,
+    "defense": 10,
+    "movement": 0,
+    "type": "infantry",
+    "side": "German",
+    "army": "2PzA",
+    "unitNum": "C",
+    "scale": "-",
+    "frontStats": {
+      "attack": 0,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "补给单位（减员后）",
+    "isUnknown": false,
+    "id": "GE45R"
+  },
+  {
+    "name": "3PzA补给线",
+    "image": "GE-Supply-3PzA-A-f.png",
+    "combat": 0,
+    "defense": 10,
+    "movement": 0,
+    "type": "infantry",
+    "side": "German",
+    "army": "3PzA",
+    "unitNum": "A",
+    "scale": "-",
+    "frontStats": {
+      "attack": 0,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "补给单位",
+    "isUnknown": false,
+    "id": "GE45"
+  },
+  {
+    "name": "3PzA补给线",
+    "image": "GE-Supply-3PzA-A-r.png",
+    "combat": 0,
+    "defense": 10,
+    "movement": 0,
+    "type": "infantry",
+    "side": "German",
+    "army": "3PzA",
+    "unitNum": "A",
+    "scale": "-",
+    "frontStats": {
+      "attack": 0,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "补给单位",
+    "isUnknown": false,
+    "id": "GE45R"
+  },
+  {
+    "name": "3PzA补给线",
+    "image": "GE-Supply-3PzA-A-r.png",
+    "combat": 0,
+    "defense": 10,
+    "movement": 0,
+    "type": "infantry",
+    "side": "German",
+    "army": "3PzA",
+    "unitNum": "A",
+    "scale": "-",
+    "frontStats": {
+      "attack": 0,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "补给单位（减员后）",
+    "isUnknown": false,
+    "id": "GE46R"
+  },
+  {
+    "name": "3PzA补给线",
+    "image": "GE-Supply-3PzA-B-f.png",
+    "combat": 0,
+    "defense": 10,
+    "movement": 0,
+    "type": "infantry",
+    "side": "German",
+    "army": "3PzA",
+    "unitNum": "B",
+    "scale": "-",
+    "frontStats": {
+      "attack": 0,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "补给单位",
+    "isUnknown": false,
+    "id": "GE46"
+  },
+  {
+    "name": "3PzA补给线",
+    "image": "GE-Supply-3PzA-B-r.png",
+    "combat": 0,
+    "defense": 10,
+    "movement": 0,
+    "type": "infantry",
+    "side": "German",
+    "army": "3PzA",
+    "unitNum": "B",
+    "scale": "-",
+    "frontStats": {
+      "attack": 0,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "补给单位",
+    "isUnknown": false,
+    "id": "GE46R"
+  },
+  {
+    "name": "3PzA补给线",
+    "image": "GE-Supply-3PzA-B-r.png",
+    "combat": 0,
+    "defense": 10,
+    "movement": 0,
+    "type": "infantry",
+    "side": "German",
+    "army": "3PzA",
+    "unitNum": "B",
+    "scale": "-",
+    "frontStats": {
+      "attack": 0,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "补给单位（减员后）",
+    "isUnknown": false,
+    "id": "GE47R"
+  },
+  {
+    "name": "3PzA补给线",
+    "image": "GE-Supply-3PzA-C-f.png",
+    "combat": 0,
+    "defense": 10,
+    "movement": 0,
+    "type": "infantry",
+    "side": "German",
+    "army": "3PzA",
+    "unitNum": "C",
+    "scale": "-",
+    "frontStats": {
+      "attack": 0,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "补给单位",
+    "isUnknown": false,
+    "id": "GE47"
+  },
+  {
+    "name": "3PzA补给线",
+    "image": "GE-Supply-3PzA-C-r.png",
+    "combat": 0,
+    "defense": 10,
+    "movement": 0,
+    "type": "infantry",
+    "side": "German",
+    "army": "3PzA",
+    "unitNum": "C",
+    "scale": "-",
+    "frontStats": {
+      "attack": 0,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "补给单位",
+    "isUnknown": false,
+    "id": "GE47R"
+  },
+  {
+    "name": "3PzA补给线",
+    "image": "GE-Supply-3PzA-C-r.png",
+    "combat": 0,
+    "defense": 10,
+    "movement": 0,
+    "type": "infantry",
+    "side": "German",
+    "army": "3PzA",
+    "unitNum": "C",
+    "scale": "-",
+    "frontStats": {
+      "attack": 0,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "补给单位（减员后）",
+    "isUnknown": false,
+    "id": "GE48R"
+  },
+  {
+    "name": "4A补给线",
+    "image": "GE-Supply-4A-A-f.png",
+    "combat": 0,
+    "defense": 10,
+    "movement": 0,
+    "type": "infantry",
+    "side": "German",
+    "army": "4A",
+    "unitNum": "A",
+    "scale": "-",
+    "frontStats": {
+      "attack": 0,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "补给单位",
+    "isUnknown": false,
+    "id": "GE48"
+  },
+  {
+    "name": "4A补给线",
+    "image": "GE-Supply-4A-A-r.png",
+    "combat": 0,
+    "defense": 10,
+    "movement": 0,
+    "type": "infantry",
+    "side": "German",
+    "army": "4A",
+    "unitNum": "A",
+    "scale": "-",
+    "frontStats": {
+      "attack": 0,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "补给单位",
+    "isUnknown": false,
+    "id": "GE48R"
+  },
+  {
+    "name": "4A补给线",
+    "image": "GE-Supply-4A-A-r.png",
+    "combat": 0,
+    "defense": 10,
+    "movement": 0,
+    "type": "infantry",
+    "side": "German",
+    "army": "4A",
+    "unitNum": "A",
+    "scale": "-",
+    "frontStats": {
+      "attack": 0,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "补给单位（减员后）",
+    "isUnknown": false,
+    "id": "GE49R"
+  },
+  {
+    "name": "4A补给线",
+    "image": "GE-Supply-4A-B-f.png",
+    "combat": 0,
+    "defense": 10,
+    "movement": 0,
+    "type": "infantry",
+    "side": "German",
+    "army": "4A",
+    "unitNum": "B",
+    "scale": "-",
+    "frontStats": {
+      "attack": 0,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "补给单位",
+    "isUnknown": false,
+    "id": "GE49"
+  },
+  {
+    "name": "4A补给线",
+    "image": "GE-Supply-4A-B-r.png",
+    "combat": 0,
+    "defense": 10,
+    "movement": 0,
+    "type": "infantry",
+    "side": "German",
+    "army": "4A",
+    "unitNum": "B",
+    "scale": "-",
+    "frontStats": {
+      "attack": 0,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "补给单位",
+    "isUnknown": false,
+    "id": "GE49R"
+  },
+  {
+    "name": "4A补给线",
+    "image": "GE-Supply-4A-B-r.png",
+    "combat": 0,
+    "defense": 10,
+    "movement": 0,
+    "type": "infantry",
+    "side": "German",
+    "army": "4A",
+    "unitNum": "B",
+    "scale": "-",
+    "frontStats": {
+      "attack": 0,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "补给单位（减员后）",
+    "isUnknown": false,
+    "id": "GE50R"
+  },
+  {
+    "name": "4PzA补给线",
+    "image": "GE-Supply-4PzA-A-f.png",
+    "combat": 0,
+    "defense": 10,
+    "movement": 0,
+    "type": "infantry",
+    "side": "German",
+    "army": "4PzA",
+    "unitNum": "A",
+    "scale": "-",
+    "frontStats": {
+      "attack": 0,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": false,
+    "note": "补给单位",
+    "isUnknown": false,
+    "id": "GE50"
+  },
+  {
+    "name": "4PzA补给线",
+    "image": "GE-Supply-4PzA-A-r.png",
+    "combat": 0,
+    "defense": 10,
+    "movement": 0,
+    "type": "infantry",
+    "side": "German",
+    "army": "4PzA",
+    "unitNum": "A",
+    "scale": "-",
+    "frontStats": {
+      "attack": 0,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "补给单位",
+    "isUnknown": false,
+    "id": "GE50R"
+  },
+  {
+    "name": "4PzA补给线",
+    "image": "GE-Supply-4PzA-A-r.png",
+    "combat": 0,
+    "defense": 10,
+    "movement": 0,
+    "type": "infantry",
+    "side": "German",
+    "army": "4PzA",
+    "unitNum": "A",
+    "scale": "-",
+    "frontStats": {
+      "attack": 0,
+      "defense": 10,
+      "movement": 0
+    },
+    "backStats": {
+      "attack": 0,
+      "defense": 0,
+      "movement": 0
+    },
+    "isReduced": true,
+    "note": "补给单位（减员后）",
+    "isUnknown": false,
+    "id": "GE51R"
+  }
+]
